@@ -1,0 +1,115 @@
+<?xml version="1.0" ?>
+<robot name="simple_truck">
+<!-- Truck Body - Moved center of mass BACK for easier wheelies -->
+<link name="truck_body">
+<visual>
+<geometry>
+<box size="1.2 0.6 0.5"/>
+</geometry>
+<material name="red"/>
+</visual>
+<collision>
+<geometry>
+<box size="1.2 0.6 0.5"/>
+</geometry>
+</collision>
+<inertial>
+<mass value="2.5"/>
+<origin xyz="-0.08 0 0"/>  <!-- Shifted back slightly (was -0.15) for more stability -->
+<inertia ixx="0.5" iyy="0.7" izz="0.55"/>
+</inertial>
+</link>
+
+<!-- Front wheels (LIGHTER) -->
+<link name="wheel_front_left">
+<visual>
+<geometry><cylinder radius="0.25" length="0.12"/></geometry>
+<origin rpy="1.5708 0 0"/>
+<material name="black"/>
+</visual>
+<collision>
+<geometry><cylinder radius="0.25" length="0.12"/></geometry>
+<origin rpy="1.5708 0 0"/>
+</collision>
+<inertial><mass value="0.8"/><inertia ixx="0.008" iyy="0.008" izz="0.008"/></inertial>  <!-- Moderate weight -->
+</link>
+
+<link name="wheel_front_right">
+<visual>
+<geometry><cylinder radius="0.25" length="0.12"/></geometry>
+<origin rpy="1.5708 0 0"/>
+<material name="black"/>
+</visual>
+<collision>
+<geometry><cylinder radius="0.25" length="0.12"/></geometry>
+<origin rpy="1.5708 0 0"/>
+</collision>
+<inertial><mass value="0.8"/><inertia ixx="0.008" iyy="0.008" izz="0.008"/></inertial>  <!-- Moderate weight -->
+</link>
+
+<!-- Rear wheels (HEAVIER for traction) -->
+<link name="wheel_rear_left">
+<visual>
+<geometry><cylinder radius="0.35" length="0.15"/></geometry>
+<origin rpy="1.5708 0 0"/>
+<material name="black"/>
+</visual>
+<collision>
+<geometry><cylinder radius="0.35" length="0.15"/></geometry>
+<origin rpy="1.5708 0 0"/>
+</collision>
+<inertial><mass value="2.0"/><inertia ixx="0.03" iyy="0.03" izz="0.03"/></inertial>  <!-- Heavier -->
+</link>
+
+<link name="wheel_rear_right">
+<visual>
+<geometry><cylinder radius="0.35" length="0.15"/></geometry>
+<origin rpy="1.5708 0 0"/>
+<material name="black"/>
+</visual>
+<collision>
+<geometry><cylinder radius="0.35" length="0.15"/></geometry>
+<origin rpy="1.5708 0 0"/>
+</collision>
+<inertial><mass value="2.0"/><inertia ixx="0.03" iyy="0.03" izz="0.03"/></inertial>  <!-- Heavier -->
+</link>
+
+<!-- Joints -->
+<!-- Front wheels spin freely -->
+<joint name="joint_front_left" type="revolute">
+<parent link="truck_body"/>
+<child link="wheel_front_left"/>
+<origin xyz="0.5 0.3 -0.15" rpy="0 0 0"/>
+<axis xyz="0 1 0"/>
+<limit effort="0" lower="-1000" upper="1000" velocity="150"/>
+<dynamics damping="0.1" friction="0.5"/>  <!-- Moderate friction for stability -->
+</joint>
+
+<joint name="joint_front_right" type="revolute">
+<parent link="truck_body"/>
+<child link="wheel_front_right"/>
+<origin xyz="0.5 -0.3 -0.15" rpy="0 0 0"/>
+<axis xyz="0 1 0"/>
+<limit effort="0" lower="-1000" upper="1000" velocity="150"/>
+<dynamics damping="0.1" friction="0.5"/>  <!-- Moderate friction for stability -->
+</joint>
+
+<!-- Rear wheels powered with MASSIVE torque capacity -->
+<joint name="joint_rear_left" type="revolute">
+<parent link="truck_body"/>
+<child link="wheel_rear_left"/>
+<origin xyz="-0.5 0.3 -0.15" rpy="0 0 0"/>
+<axis xyz="0 1 0"/>
+<limit effort="5000" lower="-1000" upper="1000" velocity="150"/>  <!-- HUGE effort limit -->
+<dynamics damping="0.2" friction="1.5"/>  <!-- High friction for grip -->
+</joint>
+
+<joint name="joint_rear_right" type="revolute">
+<parent link="truck_body"/>
+<child link="wheel_rear_right"/>
+<origin xyz="-0.5 -0.3 -0.15" rpy="0 0 0"/>
+<axis xyz="0 1 0"/>
+<limit effort="5000" lower="-1000" upper="1000" velocity="150"/>  <!-- HUGE effort limit -->
+<dynamics damping="0.2" friction="1.5"/>  <!-- High friction for grip -->
+</joint>
+</robot>

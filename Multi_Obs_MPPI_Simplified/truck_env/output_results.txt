@@ -1,0 +1,598 @@
+
+📊 Using MPPI Controller (maintains mean sequence)
+
+============================================================
+MPPI Episode 1
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3977.2
+Step   50 | Pos:   0.59 | Vel:  1.69 | Action: 0 | Pred.Cost:   3559.4
+Step  100 | Pos:   1.57 | Vel:  2.79 | Action: 0 | Pred.Cost:   3389.1
+Step  150 | Pos:   2.09 | Vel:  2.02 | Action: 0 | Pred.Cost:   3346.5
+Step  200 | Pos:   3.08 | Vel:  2.93 | Action: 0 | Pred.Cost:   2965.2
+Step  250 | Pos:   3.58 | Vel:  0.87 | Action: 0 | Pred.Cost:   2456.5
+Step  300 | Pos:   4.32 | Vel:  2.16 | Action: 1 | Pred.Cost:   2258.0
+Step  350 | Pos:   5.23 | Vel:  0.46 | Action: 0 | Pred.Cost:   4448.4
+Step  400 | Pos:   5.59 | Vel:  1.87 | Action: 2 | Pred.Cost:   2774.8
+Step  450 | Pos:   6.46 | Vel:  1.28 | Action: 1 | Pred.Cost:   -229.7
+Step  500 | Pos:   6.87 | Vel:  1.22 | Action: 0 | Pred.Cost:   2870.8
+Step  550 | Pos:   6.88 | Vel:  0.21 | Action: 0 | Pred.Cost:   2793.2
+Step  600 | Pos:   7.41 | Vel:  1.69 | Action: 0 | Pred.Cost:   2729.5
+Step  650 | Pos:   7.94 | Vel:  1.94 | Action: 1 | Pred.Cost:   2589.4
+Step  700 | Pos:   8.68 | Vel:  0.28 | Action: 2 | Pred.Cost:   2461.1
+Step  750 | Pos:   9.23 | Vel:  1.93 | Action: 1 | Pred.Cost:   2409.2
+Step  800 | Pos:  10.34 | Vel:  3.26 | Action: 0 | Pred.Cost:   1730.8
+Step  850 | Pos:  10.63 | Vel:  1.54 | Action: 1 | Pred.Cost:   1968.0
+Step  900 | Pos:  11.50 | Vel:  2.90 | Action: 2 | Pred.Cost:   1710.4
+Step  950 | Pos:  12.17 | Vel: -0.23 | Action: 2 | Pred.Cost:   3331.0
+Step 1000 | Pos:  12.95 | Vel:  2.57 | Action: 1 | Pred.Cost:  -4476.3
+Step 1050 | Pos:  13.68 | Vel:  0.98 | Action: 1 | Pred.Cost:   1857.4
+Step 1100 | Pos:  13.72 | Vel:  0.22 | Action: 0 | Pred.Cost:   1860.2
+Step 1150 | Pos:  14.18 | Vel:  1.68 | Action: 0 | Pred.Cost:   1984.0
+Step 1200 | Pos:  14.70 | Vel:  1.50 | Action: 1 | Pred.Cost:   1712.7
+Step 1250 | Pos:  15.51 | Vel:  2.42 | Action: 1 | Pred.Cost:   1590.5
+Step 1300 | Pos:  15.94 | Vel:  1.11 | Action: 1 | Pred.Cost:   1621.3
+Step 1350 | Pos:  16.76 | Vel:  2.54 | Action: 1 | Pred.Cost:   1422.9
+Step 1400 | Pos:  17.05 | Vel:  1.40 | Action: 0 | Pred.Cost:   1472.9
+Step 1450 | Pos:  17.83 | Vel:  2.40 | Action: 1 | Pred.Cost:   1294.2
+Step 1500 | Pos:  18.38 | Vel: -0.27 | Action: 1 | Pred.Cost:   1232.9
+Step 1550 | Pos:  18.94 | Vel:  2.04 | Action: 0 | Pred.Cost:   1154.9
+Step 1600 | Pos:  19.85 | Vel:  0.36 | Action: 0 | Pred.Cost:   1132.2
+Step 1650 | Pos:  20.14 | Vel:  1.69 | Action: 1 | Pred.Cost:   1001.4
+Step 1700 | Pos:  21.06 | Vel:  2.75 | Action: 1 | Pred.Cost:    939.5
+Step 1750 | Pos:  21.42 | Vel:  1.25 | Action: 0 | Pred.Cost:    915.2
+Step 1800 | Pos:  22.21 | Vel:  2.28 | Action: 1 | Pred.Cost:    735.6
+Step 1850 | Pos:  22.56 | Vel:  1.30 | Action: 0 | Pred.Cost:    692.6
+Step 1900 | Pos:  23.28 | Vel:  2.32 | Action: 1 | Pred.Cost:    592.8
+Step 1950 | Pos:  23.90 | Vel: -0.07 | Action: 0 | Pred.Cost:    509.0
+Step 2000 | Pos:  24.47 | Vel:  2.10 | Action: 1 | Pred.Cost:    445.0
+Step 2050 | Pos:  25.36 | Vel:  0.27 | Action: 1 | Pred.Cost:    315.6
+Step 2100 | Pos:  25.67 | Vel:  1.79 | Action: 1 | Pred.Cost:    277.1
+Step 2150 | Pos:  26.60 | Vel:  2.50 | Action: 1 | Pred.Cost:    214.0
+Step 2200 | Pos:  26.86 | Vel:  1.44 | Action: 1 | Pred.Cost:    193.4
+Step 2250 | Pos:  27.67 | Vel:  2.51 | Action: 0 | Pred.Cost:     24.9
+Step 2300 | Pos:  28.08 | Vel:  1.29 | Action: 0 | Pred.Cost:     43.2
+Step 2350 | Pos:  28.81 | Vel:  2.12 | Action: 0 | Pred.Cost:    -92.9
+Step 2400 | Pos:  29.76 | Vel:  2.13 | Action: 0 | Pred.Cost:   -199.9
+
+✓ SUCCESS! Reached goal at step 2436
+
+Episode Summary:
+  Total Reward: 4677.44
+  Steps: 2437
+  Final Position: 30.00
+  Success: True
+
+============================================================
+MPPI Episode 2
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 0 | Pred.Cost:   4039.4
+Step   50 | Pos:   0.60 | Vel:  1.93 | Action: 0 | Pred.Cost:   3566.3
+Step  100 | Pos:   1.58 | Vel:  2.88 | Action: 0 | Pred.Cost:   3390.1
+Step  150 | Pos:   2.18 | Vel:  1.79 | Action: 2 | Pred.Cost:   3313.4
+Step  200 | Pos:   3.07 | Vel:  2.80 | Action: 1 | Pred.Cost:   3041.2
+Step  250 | Pos:   3.55 | Vel:  0.94 | Action: 0 | Pred.Cost:   2494.5
+Step  300 | Pos:   4.31 | Vel:  2.26 | Action: 1 | Pred.Cost:   2591.5
+Step  350 | Pos:   5.16 | Vel:  0.07 | Action: 0 | Pred.Cost:   4148.3
+Step  400 | Pos:   5.75 | Vel:  1.64 | Action: 2 | Pred.Cost:    878.7
+Step  450 | Pos:   6.55 | Vel:  0.77 | Action: 0 | Pred.Cost:   1111.7
+Step  500 | Pos:   6.78 | Vel:  0.05 | Action: 0 | Pred.Cost:   2754.9
+Step  550 | Pos:   6.94 | Vel:  1.26 | Action: 0 | Pred.Cost:   2839.3
+Step  600 | Pos:   7.38 | Vel: -0.08 | Action: 0 | Pred.Cost:   2859.8
+Step  650 | Pos:   7.61 | Vel:  1.20 | Action: 0 | Pred.Cost:   2628.9
+Step  700 | Pos:   8.17 | Vel: -0.25 | Action: 0 | Pred.Cost:   2569.6
+Step  750 | Pos:   8.83 | Vel:  2.53 | Action: 2 | Pred.Cost:   2450.9
+Step  800 | Pos:   9.94 | Vel:  0.97 | Action: 2 | Pred.Cost:   2299.7
+Step  850 | Pos:  10.35 | Vel:  1.79 | Action: 1 | Pred.Cost:   1584.1
+Step  900 | Pos:  11.32 | Vel:  2.90 | Action: 1 | Pred.Cost:   1360.6
+Step  950 | Pos:  11.65 | Vel:  1.57 | Action: 1 | Pred.Cost:   2016.9
+Step 1000 | Pos:  12.46 | Vel:  2.32 | Action: 0 | Pred.Cost:   3103.8
+Step 1050 | Pos:  13.47 | Vel:  1.04 | Action: 1 | Pred.Cost:   -571.9
+Step 1100 | Pos:  13.60 | Vel:  0.13 | Action: 1 | Pred.Cost:   1858.1
+Step 1150 | Pos:  13.80 | Vel:  1.18 | Action: 0 | Pred.Cost:   2281.9
+Step 1200 | Pos:  14.29 | Vel:  0.10 | Action: 0 | Pred.Cost:   1889.0
+Step 1250 | Pos:  14.34 | Vel:  0.30 | Action: 0 | Pred.Cost:   1885.3
+Step 1300 | Pos:  14.99 | Vel:  2.23 | Action: 0 | Pred.Cost:   1859.9
+Step 1350 | Pos:  15.35 | Vel:  0.89 | Action: 0 | Pred.Cost:   1720.5
+Step 1400 | Pos:  15.95 | Vel:  2.11 | Action: 0 | Pred.Cost:   1623.4
+Step 1450 | Pos:  16.70 | Vel:  0.04 | Action: 0 | Pred.Cost:   1528.6
+Step 1500 | Pos:  17.12 | Vel:  1.86 | Action: 0 | Pred.Cost:   1395.4
+Step 1550 | Pos:  18.10 | Vel:  2.75 | Action: 1 | Pred.Cost:   1326.0
+Step 1600 | Pos:  18.34 | Vel:  1.52 | Action: 1 | Pred.Cost:   1232.7
+Step 1650 | Pos:  19.14 | Vel:  2.46 | Action: 0 | Pred.Cost:   1124.6
+Step 1700 | Pos:  19.61 | Vel:  1.02 | Action: 1 | Pred.Cost:   1148.7
+Step 1750 | Pos:  20.32 | Vel:  2.29 | Action: 1 | Pred.Cost:    968.9
+Step 1800 | Pos:  20.92 | Vel: -0.19 | Action: 0 | Pred.Cost:    989.6
+Step 1850 | Pos:  21.42 | Vel:  1.95 | Action: 0 | Pred.Cost:    835.1
+Step 1900 | Pos:  22.37 | Vel:  0.64 | Action: 1 | Pred.Cost:    720.5
+Step 1950 | Pos:  22.67 | Vel:  1.70 | Action: 1 | Pred.Cost:    746.3
+Step 2000 | Pos:  23.59 | Vel:  2.71 | Action: 1 | Pred.Cost:    533.7
+Step 2050 | Pos:  23.88 | Vel:  1.37 | Action: 1 | Pred.Cost:    582.3
+Step 2100 | Pos:  24.65 | Vel:  2.24 | Action: 0 | Pred.Cost:    419.8
+Step 2150 | Pos:  25.21 | Vel: -0.16 | Action: 1 | Pred.Cost:    419.1
+Step 2200 | Pos:  25.78 | Vel:  2.01 | Action: 1 | Pred.Cost:    264.0
+Step 2250 | Pos:  26.60 | Vel:  0.17 | Action: 0 | Pred.Cost:    192.7
+Step 2300 | Pos:  26.89 | Vel:  1.64 | Action: 1 | Pred.Cost:    130.3
+Step 2350 | Pos:  27.78 | Vel:  2.65 | Action: 0 | Pred.Cost:      6.1
+Step 2400 | Pos:  28.15 | Vel:  1.24 | Action: 0 | Pred.Cost:    -41.1
+Step 2450 | Pos:  28.89 | Vel:  2.40 | Action: 0 | Pred.Cost:   -143.5
+Step 2500 | Pos:  29.76 | Vel:  0.39 | Action: 0 | Pred.Cost:   -175.0
+
+✓ SUCCESS! Reached goal at step 2521
+
+Episode Summary:
+  Total Reward: 4742.41
+  Steps: 2522
+  Final Position: 30.00
+  Success: True
+
+============================================================
+MPPI Episode 3
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3745.1
+Step   50 | Pos:   0.59 | Vel:  1.89 | Action: 0 | Pred.Cost:   3560.2
+Step  100 | Pos:   1.54 | Vel:  2.84 | Action: 1 | Pred.Cost:   3391.5
+Step  150 | Pos:   1.84 | Vel:  1.75 | Action: 0 | Pred.Cost:   3361.6
+Step  200 | Pos:   2.71 | Vel:  2.82 | Action: 0 | Pred.Cost:   3249.9
+Step  250 | Pos:   3.50 | Vel: -0.06 | Action: 0 | Pred.Cost:   2595.4
+Step  300 | Pos:   3.87 | Vel:  1.84 | Action: 1 | Pred.Cost:   3073.4
+Step  350 | Pos:   4.85 | Vel:  3.06 | Action: 1 | Pred.Cost:   3044.2
+Step  400 | Pos:   5.28 | Vel:  1.69 | Action: 0 | Pred.Cost:   4028.0
+Step  450 | Pos:   6.22 | Vel:  2.59 | Action: 0 | Pred.Cost:  -3568.9
+Step  500 | Pos:   6.70 | Vel:  0.28 | Action: 0 | Pred.Cost:   2799.4
+Step  550 | Pos:   6.80 | Vel:  0.63 | Action: 0 | Pred.Cost:   2823.8
+Step  600 | Pos:   7.33 | Vel:  0.98 | Action: 1 | Pred.Cost:   2682.2
+Step  650 | Pos:   7.64 | Vel:  0.77 | Action: 0 | Pred.Cost:   2667.5
+Step  700 | Pos:   8.14 | Vel:  2.11 | Action: 0 | Pred.Cost:   2558.5
+Step  750 | Pos:   8.57 | Vel: -0.37 | Action: 1 | Pred.Cost:   2493.9
+Step  800 | Pos:   9.22 | Vel:  1.99 | Action: 0 | Pred.Cost:   2411.2
+Step  850 | Pos:  10.25 | Vel:  1.62 | Action: 0 | Pred.Cost:   1714.1
+Step  900 | Pos:  10.41 | Vel:  1.42 | Action: 0 | Pred.Cost:   1640.0
+Step  950 | Pos:  11.04 | Vel:  2.15 | Action: 1 | Pred.Cost:   1736.3
+Step 1000 | Pos:  11.80 | Vel:  0.10 | Action: 1 | Pred.Cost:   2124.8
+Step 1050 | Pos:  12.06 | Vel:  1.41 | Action: 1 | Pred.Cost:   3091.0
+Step 1100 | Pos:  12.86 | Vel:  2.41 | Action: 1 | Pred.Cost:  -2579.7
+Step 1150 | Pos:  13.55 | Vel:  0.66 | Action: 0 | Pred.Cost:    835.6
+Step 1200 | Pos:  13.86 | Vel:  1.32 | Action: 1 | Pred.Cost:   1867.0
+Step 1250 | Pos:  13.96 | Vel:  0.80 | Action: 0 | Pred.Cost:   1825.6
+Step 1300 | Pos:  14.46 | Vel:  0.14 | Action: 0 | Pred.Cost:   1767.7
+Step 1350 | Pos:  14.78 | Vel:  1.77 | Action: 1 | Pred.Cost:   1694.1
+Step 1400 | Pos:  15.66 | Vel:  2.61 | Action: 1 | Pred.Cost:   1646.4
+Step 1450 | Pos:  15.90 | Vel:  1.59 | Action: 1 | Pred.Cost:   1622.1
+Step 1500 | Pos:  16.76 | Vel:  2.61 | Action: 1 | Pred.Cost:   1509.2
+Step 1550 | Pos:  17.14 | Vel:  1.27 | Action: 1 | Pred.Cost:   1392.5
+Step 1600 | Pos:  17.85 | Vel:  2.27 | Action: 0 | Pred.Cost:   1296.3
+Step 1650 | Pos:  18.46 | Vel: -0.14 | Action: 0 | Pred.Cost:   1228.8
+Step 1700 | Pos:  18.90 | Vel:  1.97 | Action: 1 | Pred.Cost:   1171.5
+Step 1750 | Pos:  19.87 | Vel:  0.62 | Action: 1 | Pred.Cost:   1049.7
+Step 1800 | Pos:  20.11 | Vel:  1.51 | Action: 0 | Pred.Cost:   1048.2
+Step 1850 | Pos:  20.94 | Vel:  2.52 | Action: 0 | Pred.Cost:    885.1
+Step 1900 | Pos:  21.36 | Vel:  1.21 | Action: 1 | Pred.Cost:    842.7
+Step 1950 | Pos:  22.04 | Vel:  2.16 | Action: 0 | Pred.Cost:    750.4
+Step 2000 | Pos:  22.79 | Vel: -0.01 | Action: 1 | Pred.Cost:    665.7
+Step 2050 | Pos:  23.26 | Vel:  1.96 | Action: 1 | Pred.Cost:    598.2
+Step 2100 | Pos:  24.13 | Vel:  0.39 | Action: 1 | Pred.Cost:    493.7
+Step 2150 | Pos:  24.41 | Vel:  1.60 | Action: 0 | Pred.Cost:    519.4
+Step 2200 | Pos:  25.31 | Vel:  2.62 | Action: 1 | Pred.Cost:    389.4
+Step 2250 | Pos:  25.63 | Vel:  1.32 | Action: 1 | Pred.Cost:    279.3
+Step 2300 | Pos:  26.38 | Vel:  2.35 | Action: 1 | Pred.Cost:    186.2
+Step 2350 | Pos:  26.93 | Vel: -0.24 | Action: 0 | Pred.Cost:    194.4
+Step 2400 | Pos:  27.41 | Vel:  1.89 | Action: 0 | Pred.Cost:     59.4
+Step 2450 | Pos:  28.33 | Vel:  0.39 | Action: 1 | Pred.Cost:    -57.2
+Step 2500 | Pos:  28.61 | Vel:  1.69 | Action: 0 | Pred.Cost:   -105.6
+Step 2550 | Pos:  29.52 | Vel:  2.62 | Action: 0 | Pred.Cost:   -160.5
+Step 2600 | Pos:  29.92 | Vel:  1.51 | Action: 1 | Pred.Cost:   -196.2
+
+✓ SUCCESS! Reached goal at step 2606
+
+Episode Summary:
+  Total Reward: 4929.49
+  Steps: 2607
+  Final Position: 30.01
+  Success: True
+
+============================================================
+MPPI Episode 4
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3833.6
+Step   50 | Pos:   0.58 | Vel:  1.69 | Action: 0 | Pred.Cost:   3562.7
+Step  100 | Pos:   1.56 | Vel:  2.52 | Action: 1 | Pred.Cost:   3388.8
+Step  150 | Pos:   1.82 | Vel:  1.62 | Action: 2 | Pred.Cost:   3366.9
+Step  200 | Pos:   2.63 | Vel:  2.74 | Action: 0 | Pred.Cost:   3257.3
+Step  250 | Pos:   3.58 | Vel:  0.15 | Action: 0 | Pred.Cost:   2480.4
+Step  300 | Pos:   3.90 | Vel:  1.67 | Action: 1 | Pred.Cost:   3135.4
+Step  350 | Pos:   4.81 | Vel:  2.63 | Action: 0 | Pred.Cost:   3438.2
+Step  400 | Pos:   5.41 | Vel: -0.04 | Action: 2 | Pred.Cost:   4137.1
+Step  450 | Pos:   6.00 | Vel:  2.38 | Action: 2 | Pred.Cost:  -3194.1
+Step  500 | Pos:   6.67 | Vel:  0.76 | Action: 1 | Pred.Cost:   3975.0
+Step  550 | Pos:   6.80 | Vel: -0.51 | Action: 0 | Pred.Cost:   2773.8
+Step  600 | Pos:   7.15 | Vel:  1.57 | Action: 0 | Pred.Cost:   2867.7
+Step  650 | Pos:   7.56 | Vel:  1.11 | Action: 1 | Pred.Cost:   2657.3
+Step  700 | Pos:   8.16 | Vel:  2.34 | Action: 1 | Pred.Cost:   2549.9
+Step  750 | Pos:   8.48 | Vel:  1.43 | Action: 1 | Pred.Cost:   2502.4
+Step  800 | Pos:   9.33 | Vel:  2.39 | Action: 2 | Pred.Cost:   2383.9
+Step  850 | Pos:  10.14 | Vel:  0.08 | Action: 0 | Pred.Cost:   1915.6
+Step  900 | Pos:  10.45 | Vel:  1.48 | Action: 0 | Pred.Cost:   1755.8
+Step  950 | Pos:  11.33 | Vel:  2.56 | Action: 0 | Pred.Cost:   1521.8
+Step 1000 | Pos:  11.69 | Vel:  1.85 | Action: 1 | Pred.Cost:   2217.9
+Step 1050 | Pos:  12.56 | Vel:  0.26 | Action: 2 | Pred.Cost:   2758.1
+Step 1100 | Pos:  13.31 | Vel:  2.19 | Action: 0 | Pred.Cost:  -2914.8
+Step 1150 | Pos:  13.69 | Vel:  0.75 | Action: 0 | Pred.Cost:   1867.8
+Step 1200 | Pos:  13.99 | Vel: -0.13 | Action: 0 | Pred.Cost:   1999.4
+Step 1250 | Pos:  14.34 | Vel:  1.64 | Action: 0 | Pred.Cost:   1797.2
+Step 1300 | Pos:  14.54 | Vel:  1.00 | Action: 0 | Pred.Cost:   1817.9
+Step 1350 | Pos:  15.20 | Vel:  2.07 | Action: 1 | Pred.Cost:   1629.5
+Step 1400 | Pos:  15.57 | Vel:  1.57 | Action: 1 | Pred.Cost:   1668.1
+Step 1450 | Pos:  16.43 | Vel:  2.55 | Action: 1 | Pred.Cost:   1468.8
+Step 1500 | Pos:  16.78 | Vel:  1.28 | Action: 1 | Pred.Cost:   1435.8
+Step 1550 | Pos:  17.52 | Vel:  2.31 | Action: 1 | Pred.Cost:   1336.4
+Step 1600 | Pos:  18.16 | Vel: -0.21 | Action: 0 | Pred.Cost:   1255.1
+Step 1650 | Pos:  18.79 | Vel:  2.14 | Action: 0 | Pred.Cost:   1176.4
+Step 1700 | Pos:  19.57 | Vel:  0.19 | Action: 0 | Pred.Cost:   1077.2
+Step 1750 | Pos:  20.02 | Vel:  1.80 | Action: 1 | Pred.Cost:   1018.7
+Step 1800 | Pos:  20.76 | Vel:  0.13 | Action: 0 | Pred.Cost:   1067.5
+Step 1850 | Pos:  21.25 | Vel:  2.04 | Action: 1 | Pred.Cost:    854.8
+Step 1900 | Pos:  22.08 | Vel:  0.35 | Action: 0 | Pred.Cost:    768.1
+Step 1950 | Pos:  22.34 | Vel:  1.56 | Action: 0 | Pred.Cost:    715.3
+Step 2000 | Pos:  23.20 | Vel:  2.48 | Action: 1 | Pred.Cost:    670.0
+Step 2050 | Pos:  23.57 | Vel: -0.40 | Action: 1 | Pred.Cost:    553.0
+Step 2100 | Pos:  24.16 | Vel:  2.04 | Action: 0 | Pred.Cost:    482.4
+Step 2150 | Pos:  24.96 | Vel:  0.25 | Action: 1 | Pred.Cost:    443.4
+Step 2200 | Pos:  25.31 | Vel:  1.80 | Action: 0 | Pred.Cost:    335.6
+Step 2250 | Pos:  26.27 | Vel:  2.48 | Action: 0 | Pred.Cost:    210.7
+Step 2300 | Pos:  26.51 | Vel:  1.53 | Action: 1 | Pred.Cost:    164.1
+Step 2350 | Pos:  27.34 | Vel:  2.51 | Action: 1 | Pred.Cost:    126.0
+Step 2400 | Pos:  27.71 | Vel:  1.39 | Action: 1 | Pred.Cost:      9.7
+Step 2450 | Pos:  28.45 | Vel:  2.36 | Action: 1 | Pred.Cost:     -8.9
+Step 2500 | Pos:  29.10 | Vel: -0.22 | Action: 0 | Pred.Cost:   -162.8
+Step 2550 | Pos:  29.72 | Vel:  2.17 | Action: 1 | Pred.Cost:   -249.5
+
+✓ SUCCESS! Reached goal at step 2564
+
+Episode Summary:
+  Total Reward: 4578.52
+  Steps: 2565
+  Final Position: 30.01
+  Success: True
+
+============================================================
+MPPI Episode 5
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3857.6
+Step   50 | Pos:   0.58 | Vel:  1.69 | Action: 0 | Pred.Cost:   3553.3
+Step  100 | Pos:   1.55 | Vel:  2.85 | Action: 1 | Pred.Cost:   3387.0
+Step  150 | Pos:   1.99 | Vel:  1.78 | Action: 0 | Pred.Cost:   3348.2
+Step  200 | Pos:   2.95 | Vel:  3.02 | Action: 0 | Pred.Cost:   3211.6
+Step  250 | Pos:   3.57 | Vel:  1.43 | Action: 0 | Pred.Cost:   2497.5
+Step  300 | Pos:   4.35 | Vel:  2.43 | Action: 1 | Pred.Cost:   2475.9
+Step  350 | Pos:   5.24 | Vel:  0.32 | Action: 0 | Pred.Cost:   4251.0
+Step  400 | Pos:   5.85 | Vel:  2.31 | Action: 0 | Pred.Cost:  -1108.9
+Step  450 | Pos:   6.59 | Vel:  0.61 | Action: 1 | Pred.Cost:   2066.8
+Step  500 | Pos:   6.85 | Vel:  1.12 | Action: 0 | Pred.Cost:   2759.4
+Step  550 | Pos:   7.09 | Vel: -0.47 | Action: 0 | Pred.Cost:   2881.5
+Step  600 | Pos:   7.56 | Vel:  0.80 | Action: 1 | Pred.Cost:   2737.9
+Step  650 | Pos:   8.25 | Vel:  2.44 | Action: 0 | Pred.Cost:   2527.1
+Step  700 | Pos:   8.62 | Vel:  1.67 | Action: 1 | Pred.Cost:   2487.3
+Step  750 | Pos:   9.61 | Vel:  2.79 | Action: 2 | Pred.Cost:   2334.4
+Step  800 | Pos:  10.13 | Vel:  0.12 | Action: 2 | Pred.Cost:   1862.2
+Step  850 | Pos:  10.88 | Vel:  2.30 | Action: 1 | Pred.Cost:   1906.0
+Step  900 | Pos:  11.77 | Vel:  0.27 | Action: 1 | Pred.Cost:   2193.0
+Step  950 | Pos:  12.14 | Vel:  1.62 | Action: 0 | Pred.Cost:   3309.9
+Step 1000 | Pos:  13.17 | Vel:  2.97 | Action: 0 | Pred.Cost:  -4745.1
+Step 1050 | Pos:  13.72 | Vel:  0.16 | Action: 1 | Pred.Cost:   2040.9
+Step 1100 | Pos:  13.58 | Vel: -0.23 | Action: 1 | Pred.Cost:   1427.5
+Step 1150 | Pos:  13.41 | Vel: -0.44 | Action: 2 | Pred.Cost:  -1269.2
+Step 1200 | Pos:  13.30 | Vel: -0.12 | Action: 0 | Pred.Cost:  -1536.1
+Step 1250 | Pos:  13.08 | Vel: -0.82 | Action: 0 | Pred.Cost:  -2704.6
+Step 1300 | Pos:  12.72 | Vel: -0.77 | Action: 2 | Pred.Cost:   3129.5
+
+✗ Episode ended early at step 1334 (pos: 12.53)
+
+Episode Summary:
+  Total Reward: 2448.85
+  Steps: 1335
+  Final Position: 12.53
+  Success: False
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  📊 Using MPPI Controller (maintains mean sequence)
+
+============================================================
+MPPI Episode 1
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3164.5
+Step   50 | Pos:   0.56 | Vel:  1.61 | Action: 0 | Pred.Cost:   3051.6
+Step  100 | Pos:   1.55 | Vel:  2.84 | Action: 1 | Pred.Cost:   2896.5
+Step  150 | Pos:   1.88 | Vel:  1.71 | Action: 0 | Pred.Cost:   2873.7
+Step  200 | Pos:   2.80 | Vel:  2.90 | Action: 1 | Pred.Cost:   2763.3
+Step  250 | Pos:   3.51 | Vel: -0.11 | Action: 1 | Pred.Cost:   1763.7
+Step  300 | Pos:   4.08 | Vel:  2.08 | Action: 0 | Pred.Cost:   2244.2
+Step  350 | Pos:   5.19 | Vel:  2.32 | Action: 2 | Pred.Cost:   3172.1
+Step  400 | Pos:   5.44 | Vel:  1.68 | Action: 1 | Pred.Cost:   3154.0
+Step  450 | Pos:   6.34 | Vel:  2.27 | Action: 0 | Pred.Cost:  -2453.0
+Step  500 | Pos:   6.75 | Vel:  0.91 | Action: 1 | Pred.Cost:   2377.1
+Step  550 | Pos:   6.95 | Vel: -0.28 | Action: 0 | Pred.Cost:   2347.3
+Step  600 | Pos:   7.32 | Vel: -0.05 | Action: 0 | Pred.Cost:   2310.1
+Step  650 | Pos:   7.54 | Vel:  1.38 | Action: 0 | Pred.Cost:   2342.9
+Step  700 | Pos:   8.23 | Vel:  2.34 | Action: 1 | Pred.Cost:   2166.0
+Step  750 | Pos:   8.65 | Vel:  1.63 | Action: 0 | Pred.Cost:   2109.1
+Step  800 | Pos:   9.40 | Vel:  2.29 | Action: 1 | Pred.Cost:   2043.9
+Step  850 | Pos:  10.38 | Vel:  0.47 | Action: 0 | Pred.Cost:   1317.3
+Step  900 | Pos:  10.61 | Vel:  1.44 | Action: 1 | Pred.Cost:   1445.6
+Step  950 | Pos:  11.47 | Vel:  2.40 | Action: 1 | Pred.Cost:   1026.2
+Step 1000 | Pos:  12.28 | Vel:  0.19 | Action: 2 | Pred.Cost:   2438.4
+Step 1050 | Pos:  12.63 | Vel:  1.98 | Action: 1 | Pred.Cost:   1471.2
+Step 1100 | Pos:  13.50 | Vel:  0.84 | Action: 1 | Pred.Cost:   -371.3
+Step 1150 | Pos:  13.86 | Vel:  0.35 | Action: 0 | Pred.Cost:   1594.0
+Step 1200 | Pos:  13.94 | Vel:  1.21 | Action: 0 | Pred.Cost:   1634.4
+Step 1250 | Pos:  14.41 | Vel: -0.19 | Action: 0 | Pred.Cost:   1596.5
+Step 1300 | Pos:  14.68 | Vel:  1.53 | Action: 0 | Pred.Cost:   1467.8
+Step 1350 | Pos:  15.52 | Vel:  2.53 | Action: 1 | Pred.Cost:   1357.0
+Step 1400 | Pos:  15.81 | Vel:  1.26 | Action: 0 | Pred.Cost:   1361.7
+Step 1450 | Pos:  16.52 | Vel:  2.25 | Action: 0 | Pred.Cost:   1258.2
+Step 1500 | Pos:  17.30 | Vel:  0.16 | Action: 1 | Pred.Cost:   1181.2
+Step 1550 | Pos:  17.62 | Vel:  1.75 | Action: 0 | Pred.Cost:   1147.7
+Step 1600 | Pos:  18.52 | Vel:  2.64 | Action: 0 | Pred.Cost:   1043.2
+Step 1650 | Pos:  18.89 | Vel:  1.22 | Action: 1 | Pred.Cost:    990.8
+Step 1700 | Pos:  19.59 | Vel:  2.19 | Action: 1 | Pred.Cost:    917.9
+Step 1750 | Pos:  20.36 | Vel:  0.13 | Action: 1 | Pred.Cost:    828.2
+Step 1800 | Pos:  20.78 | Vel:  1.94 | Action: 0 | Pred.Cost:    790.1
+Step 1850 | Pos:  21.54 | Vel:  0.14 | Action: 1 | Pred.Cost:    707.1
+Step 1900 | Pos:  21.88 | Vel:  1.73 | Action: 1 | Pred.Cost:    667.8
+Step 1950 | Pos:  22.84 | Vel:  2.71 | Action: 1 | Pred.Cost:    538.0
+Step 2000 | Pos:  23.08 | Vel:  1.49 | Action: 0 | Pred.Cost:    533.8
+Step 2050 | Pos:  23.91 | Vel:  2.49 | Action: 0 | Pred.Cost:    433.0
+Step 2100 | Pos:  24.38 | Vel: -0.26 | Action: 1 | Pred.Cost:    398.1
+Step 2150 | Pos:  24.97 | Vel:  2.04 | Action: 0 | Pred.Cost:    325.6
+Step 2200 | Pos:  25.91 | Vel:  0.70 | Action: 0 | Pred.Cost:    226.5
+Step 2250 | Pos:  26.06 | Vel:  1.33 | Action: 1 | Pred.Cost:    205.4
+Step 2300 | Pos:  26.82 | Vel:  2.30 | Action: 0 | Pred.Cost:    116.6
+Step 2350 | Pos:  27.45 | Vel: -0.11 | Action: 1 | Pred.Cost:     57.2
+Step 2400 | Pos:  27.96 | Vel:  1.97 | Action: 0 | Pred.Cost:     70.5
+Step 2450 | Pos:  28.90 | Vel:  0.74 | Action: 1 | Pred.Cost:   -113.1
+Step 2500 | Pos:  29.25 | Vel:  1.76 | Action: 0 | Pred.Cost:   -138.0
+
+✓ SUCCESS! Reached goal at step 2542
+
+Episode Summary:
+  Total Reward: 4671.56
+  Steps: 2543
+  Final Position: 30.02
+  Success: True
+
+============================================================
+MPPI Episode 2
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3176.2
+Step   50 | Pos:   0.57 | Vel:  1.72 | Action: 0 | Pred.Cost:   3054.1
+Step  100 | Pos:   1.55 | Vel:  2.78 | Action: 0 | Pred.Cost:   2900.2
+Step  150 | Pos:   1.97 | Vel:  1.83 | Action: 2 | Pred.Cost:   2850.7
+Step  200 | Pos:   2.80 | Vel:  2.35 | Action: 0 | Pred.Cost:   2770.1
+Step  250 | Pos:   3.58 | Vel: -0.04 | Action: 1 | Pred.Cost:   2024.9
+Step  300 | Pos:   4.00 | Vel:  1.92 | Action: 1 | Pred.Cost:   2140.4
+Step  350 | Pos:   5.00 | Vel:  2.87 | Action: 1 | Pred.Cost:   2539.8
+Step  400 | Pos:   5.45 | Vel:  2.07 | Action: 0 | Pred.Cost:   3168.4
+Step  450 | Pos:   6.45 | Vel:  2.47 | Action: 1 | Pred.Cost:   -605.4
+Step  500 | Pos:   6.71 | Vel: -0.03 | Action: 0 | Pred.Cost:   2453.8
+Step  550 | Pos:   6.90 | Vel:  1.09 | Action: 0 | Pred.Cost:   2403.4
+Step  600 | Pos:   7.24 | Vel: -0.33 | Action: 0 | Pred.Cost:   2318.9
+Step  650 | Pos:   7.50 | Vel:  0.07 | Action: 0 | Pred.Cost:   2626.8
+Step  700 | Pos:   7.88 | Vel:  1.14 | Action: 0 | Pred.Cost:   2238.7
+Step  750 | Pos:   8.58 | Vel:  0.20 | Action: 1 | Pred.Cost:   2134.4
+Step  800 | Pos:   9.07 | Vel:  1.79 | Action: 1 | Pred.Cost:   2086.1
+Step  850 | Pos:   9.98 | Vel:  2.55 | Action: 2 | Pred.Cost:   1947.6
+Step  900 | Pos:  10.19 | Vel:  1.34 | Action: 1 | Pred.Cost:   1627.8
+Step  950 | Pos:  10.82 | Vel:  2.00 | Action: 1 | Pred.Cost:   1519.3
+Step 1000 | Pos:  11.27 | Vel: -0.29 | Action: 1 | Pred.Cost:   1004.4
+Step 1050 | Pos:  11.90 | Vel:  1.82 | Action: 0 | Pred.Cost:   1584.6
+Step 1100 | Pos:  12.75 | Vel:  1.60 | Action: 2 | Pred.Cost:   -683.2
+Step 1150 | Pos:  13.49 | Vel:  1.51 | Action: 1 | Pred.Cost:   -462.4
+Step 1200 | Pos:  13.75 | Vel:  1.08 | Action: 0 | Pred.Cost:   1634.9
+Step 1250 | Pos:  14.01 | Vel: -0.36 | Action: 0 | Pred.Cost:   1659.2
+Step 1300 | Pos:  14.41 | Vel:  0.20 | Action: 0 | Pred.Cost:   1515.8
+Step 1350 | Pos:  14.61 | Vel: -0.04 | Action: 1 | Pred.Cost:   1555.2
+Step 1400 | Pos:  15.33 | Vel:  2.36 | Action: 1 | Pred.Cost:   1387.6
+Step 1450 | Pos:  15.82 | Vel: -0.29 | Action: 1 | Pred.Cost:   1359.1
+Step 1500 | Pos:  16.54 | Vel:  2.24 | Action: 1 | Pred.Cost:   1263.0
+Step 1550 | Pos:  17.21 | Vel: -0.01 | Action: 0 | Pred.Cost:   1185.7
+Step 1600 | Pos:  17.57 | Vel:  1.58 | Action: 1 | Pred.Cost:   1165.7
+Step 1650 | Pos:  18.51 | Vel:  2.76 | Action: 1 | Pred.Cost:   1026.5
+Step 1700 | Pos:  18.73 | Vel:  1.41 | Action: 1 | Pred.Cost:   1006.6
+Step 1750 | Pos:  19.52 | Vel:  2.35 | Action: 0 | Pred.Cost:    932.4
+Step 1800 | Pos:  19.91 | Vel:  0.62 | Action: 0 | Pred.Cost:    881.4
+Step 1850 | Pos:  20.57 | Vel:  1.93 | Action: 1 | Pred.Cost:    810.0
+Step 1900 | Pos:  21.37 | Vel:  0.16 | Action: 1 | Pred.Cost:    732.5
+Step 1950 | Pos:  21.69 | Vel:  1.72 | Action: 0 | Pred.Cost:    695.3
+Step 2000 | Pos:  22.59 | Vel:  2.64 | Action: 0 | Pred.Cost:    588.3
+Step 2050 | Pos:  22.88 | Vel:  1.41 | Action: 1 | Pred.Cost:    548.9
+Step 2100 | Pos:  23.65 | Vel:  2.44 | Action: 1 | Pred.Cost:    463.4
+Step 2150 | Pos:  24.07 | Vel: -0.32 | Action: 0 | Pred.Cost:    420.7
+Step 2200 | Pos:  24.65 | Vel:  1.96 | Action: 0 | Pred.Cost:    358.2
+Step 2250 | Pos:  25.43 | Vel:  0.26 | Action: 0 | Pred.Cost:    272.5
+Step 2300 | Pos:  25.68 | Vel:  1.50 | Action: 0 | Pred.Cost:    248.1
+Step 2350 | Pos:  26.49 | Vel:  2.42 | Action: 1 | Pred.Cost:    151.9
+Step 2400 | Pos:  26.94 | Vel:  1.21 | Action: 0 | Pred.Cost:    107.0
+Step 2450 | Pos:  27.61 | Vel:  1.98 | Action: 0 | Pred.Cost:     33.8
+Step 2500 | Pos:  28.22 | Vel: -0.03 | Action: 1 | Pred.Cost:     41.3
+Step 2550 | Pos:  28.87 | Vel:  2.13 | Action: 1 | Pred.Cost:   -107.0
+Step 2600 | Pos:  29.69 | Vel: -0.11 | Action: 1 | Pred.Cost:   -208.1
+
+✓ SUCCESS! Reached goal at step 2641
+
+Episode Summary:
+  Total Reward: 4984.44
+  Steps: 2642
+  Final Position: 30.01
+  Success: True
+
+============================================================
+MPPI Episode 3
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3166.7
+Step   50 | Pos:   0.58 | Vel:  1.91 | Action: 0 | Pred.Cost:   3041.9
+Step  100 | Pos:   1.55 | Vel:  2.83 | Action: 1 | Pred.Cost:   2892.6
+Step  150 | Pos:   1.94 | Vel:  1.70 | Action: 2 | Pred.Cost:   2874.2
+Step  200 | Pos:   2.77 | Vel:  2.87 | Action: 0 | Pred.Cost:   2771.1
+Step  250 | Pos:   3.61 | Vel:  0.01 | Action: 1 | Pred.Cost:   1660.6
+Step  300 | Pos:   3.96 | Vel:  1.69 | Action: 1 | Pred.Cost:   2297.3
+Step  350 | Pos:   4.90 | Vel:  2.71 | Action: 1 | Pred.Cost:   2234.3
+Step  400 | Pos:   5.67 | Vel: -0.06 | Action: 0 | Pred.Cost:   2616.3
+Step  450 | Pos:   5.68 | Vel: -0.03 | Action: 2 | Pred.Cost:   2580.8
+Step  500 | Pos:   5.68 | Vel:  0.01 | Action: 2 | Pred.Cost:   2432.6
+Step  550 | Pos:   5.68 | Vel:  0.01 | Action: 1 | Pred.Cost:   2223.5
+Step  600 | Pos:   5.68 | Vel:  0.00 | Action: 1 | Pred.Cost:   2539.7
+Step  650 | Pos:   5.68 | Vel: -0.01 | Action: 1 | Pred.Cost:   2566.9
+Step  700 | Pos:   5.68 | Vel:  0.01 | Action: 2 | Pred.Cost:   2401.9
+Step  750 | Pos:   5.68 | Vel:  0.01 | Action: 1 | Pred.Cost:   3100.7
+Step  800 | Pos:   5.68 | Vel:  0.01 | Action: 1 | Pred.Cost:   2312.2
+Step  850 | Pos:   5.68 | Vel:  0.01 | Action: 2 | Pred.Cost:   2264.6
+Step  900 | Pos:   5.68 | Vel: -0.01 | Action: 2 | Pred.Cost:   2188.8
+Step  950 | Pos:   5.68 | Vel:  0.02 | Action: 1 | Pred.Cost:   2636.5
+Step 1000 | Pos:   5.68 | Vel: -0.01 | Action: 2 | Pred.Cost:   2056.6
+Step 1050 | Pos:   5.68 | Vel: -0.01 | Action: 2 | Pred.Cost:   2477.9
+Step 1100 | Pos:   5.68 | Vel:  0.01 | Action: 2 | Pred.Cost:   2128.1
+Step 1150 | Pos:   5.68 | Vel: -0.02 | Action: 1 | Pred.Cost:   2650.0
+Step 1200 | Pos:   5.68 | Vel: -0.05 | Action: 1 | Pred.Cost:   2565.7
+Step 1250 | Pos:   5.68 | Vel:  0.00 | Action: 2 | Pred.Cost:   2052.2
+Step 1300 | Pos:   5.68 | Vel:  0.00 | Action: 2 | Pred.Cost:   2473.3
+Step 1350 | Pos:   5.68 | Vel:  0.00 | Action: 2 | Pred.Cost:   2301.3
+Step 1400 | Pos:   5.68 | Vel:  0.01 | Action: 2 | Pred.Cost:   2450.8
+Step 1450 | Pos:   5.68 | Vel:  0.02 | Action: 2 | Pred.Cost:   2085.0
+Step 1500 | Pos:   5.68 | Vel:  0.02 | Action: 2 | Pred.Cost:   1736.3
+Step 1550 | Pos:   5.68 | Vel: -0.01 | Action: 1 | Pred.Cost:   2772.6
+Step 1600 | Pos:   5.68 | Vel:  0.01 | Action: 1 | Pred.Cost:   2628.0
+Step 1650 | Pos:   5.39 | Vel: -16.62 | Action: 2 | Pred.Cost:  74906.6
+
+✗ Episode ended early at step 1653 (pos: 4.62)
+
+Episode Summary:
+  Total Reward: -102.20
+  Steps: 1654
+  Final Position: 4.62
+  Success: False
+
+============================================================
+MPPI Episode 4
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 0 | Pred.Cost:   3166.1
+Step   50 | Pos:   0.57 | Vel:  1.61 | Action: 0 | Pred.Cost:   3041.5
+Step  100 | Pos:   1.54 | Vel:  2.81 | Action: 0 | Pred.Cost:   2897.5
+Step  150 | Pos:   1.98 | Vel:  1.76 | Action: 0 | Pred.Cost:   2859.8
+Step  200 | Pos:   2.88 | Vel:  2.77 | Action: 0 | Pred.Cost:   2758.7
+Step  250 | Pos:   3.61 | Vel: -0.12 | Action: 1 | Pred.Cost:   2472.4
+Step  300 | Pos:   4.02 | Vel:  2.14 | Action: 1 | Pred.Cost:   2326.0
+Step  350 | Pos:   4.99 | Vel:  2.69 | Action: 1 | Pred.Cost:   2279.7
+Step  400 | Pos:   5.83 | Vel:  1.34 | Action: 2 | Pred.Cost:   -901.5
+Step  450 | Pos:   6.42 | Vel:  1.04 | Action: 1 | Pred.Cost:   -706.4
+Step  500 | Pos:   6.69 | Vel:  1.00 | Action: 0 | Pred.Cost:   6283.8
+Step  550 | Pos:   8.20 | Vel: 13.13 | Action: 0 | Pred.Cost:   9129.8
+Step  600 | Pos:   9.79 | Vel:  3.63 | Action: 0 | Pred.Cost:  10549.2
+
+✗ Episode ended early at step 643 (pos: 8.91)
+
+Episode Summary:
+  Total Reward: 1230.11
+  Steps: 644
+  Final Position: 8.91
+  Success: False
+
+============================================================
+MPPI Episode 5
+============================================================
+Step    0 | Pos:   0.05 | Vel: -0.14 | Action: 1 | Pred.Cost:   3424.6
+Step   50 | Pos:   0.58 | Vel:  1.62 | Action: 0 | Pred.Cost:   3046.1
+Step  100 | Pos:   1.55 | Vel:  2.80 | Action: 0 | Pred.Cost:   2897.8
+Step  150 | Pos:   1.92 | Vel:  1.84 | Action: 2 | Pred.Cost:   2861.8
+Step  200 | Pos:   2.85 | Vel:  2.73 | Action: 0 | Pred.Cost:   2760.4
+Step  250 | Pos:   3.53 | Vel: -0.19 | Action: 1 | Pred.Cost:   1920.8
+Step  300 | Pos:   4.07 | Vel:  2.25 | Action: 0 | Pred.Cost:   2433.8
+Step  350 | Pos:   5.14 | Vel:  2.85 | Action: 1 | Pred.Cost:   2971.2
+Step  400 | Pos:   5.47 | Vel:  1.81 | Action: 0 | Pred.Cost:   3313.8
+Step  450 | Pos:   6.36 | Vel:  2.33 | Action: 0 | Pred.Cost:  -2111.0
+Step  500 | Pos:   6.73 | Vel:  0.17 | Action: 0 | Pred.Cost:   2383.0
+Step  550 | Pos:   6.70 | Vel:  0.07 | Action: 0 | Pred.Cost:   2484.2
+Step  600 | Pos:   6.99 | Vel:  1.45 | Action: 0 | Pred.Cost:   2855.3
+Step  650 | Pos:   7.31 | Vel:  1.71 | Action: 0 | Pred.Cost:   2313.2
+Step  700 | Pos:   7.62 | Vel:  1.09 | Action: 0 | Pred.Cost:   2250.8
+Step  750 | Pos:   8.12 | Vel:  1.53 | Action: 0 | Pred.Cost:   2190.0
+Step  800 | Pos:   8.99 | Vel:  2.80 | Action: 0 | Pred.Cost:   2074.5
+Step  850 | Pos:   9.85 | Vel:  0.07 | Action: 2 | Pred.Cost:   1980.4
+Step  900 | Pos:  10.46 | Vel:  2.04 | Action: 0 | Pred.Cost:   1148.9
+Step  950 | Pos:  11.51 | Vel:  3.01 | Action: 1 | Pred.Cost:    717.7
+Step 1000 | Pos:  11.80 | Vel:  1.87 | Action: 0 | Pred.Cost:   1124.0
+Step 1050 | Pos:  12.71 | Vel:  2.67 | Action: 2 | Pred.Cost:    145.0
+Step 1100 | Pos:  13.55 | Vel:  0.47 | Action: 0 | Pred.Cost:    606.3
+Step 1150 | Pos:  13.82 | Vel:  1.12 | Action: 0 | Pred.Cost:   1624.7
+Step 1200 | Pos:  14.18 | Vel: -0.11 | Action: 1 | Pred.Cost:   1888.9
+Step 1250 | Pos:  14.44 | Vel:  1.42 | Action: 0 | Pred.Cost:   1520.7
+Step 1300 | Pos:  15.00 | Vel:  2.03 | Action: 0 | Pred.Cost:   1426.6
+Step 1350 | Pos:  15.52 | Vel: -0.23 | Action: 0 | Pred.Cost:   1389.2
+Step 1400 | Pos:  16.12 | Vel:  2.07 | Action: 1 | Pred.Cost:   1305.8
+Step 1450 | Pos:  16.89 | Vel:  0.14 | Action: 1 | Pred.Cost:   1232.9
+Step 1500 | Pos:  17.26 | Vel:  1.75 | Action: 1 | Pred.Cost:   1180.8
+Step 1550 | Pos:  18.17 | Vel:  1.36 | Action: 0 | Pred.Cost:   1081.1
+Step 1600 | Pos:  18.44 | Vel:  1.61 | Action: 0 | Pred.Cost:   1044.4
+Step 1650 | Pos:  19.32 | Vel:  2.50 | Action: 1 | Pred.Cost:    940.7
+Step 1700 | Pos:  19.61 | Vel:  1.27 | Action: 1 | Pred.Cost:    922.9
+Step 1750 | Pos:  20.31 | Vel:  2.08 | Action: 0 | Pred.Cost:    833.6
+Step 1800 | Pos:  20.81 | Vel: -0.19 | Action: 0 | Pred.Cost:    794.1
+Step 1850 | Pos:  21.28 | Vel:  1.85 | Action: 0 | Pred.Cost:    738.0
+Step 1900 | Pos:  22.19 | Vel:  0.49 | Action: 1 | Pred.Cost:    634.8
+Step 1950 | Pos:  22.44 | Vel:  1.55 | Action: 0 | Pred.Cost:    602.1
+Step 2000 | Pos:  23.28 | Vel:  2.48 | Action: 1 | Pred.Cost:    499.4
+Step 2050 | Pos:  23.59 | Vel:  1.28 | Action: 1 | Pred.Cost:    471.3
+Step 2100 | Pos:  24.28 | Vel:  2.26 | Action: 1 | Pred.Cost:    396.8
+Step 2150 | Pos:  24.83 | Vel: -0.25 | Action: 1 | Pred.Cost:    359.9
+Step 2200 | Pos:  25.30 | Vel:  1.79 | Action: 0 | Pred.Cost:    292.2
+Step 2250 | Pos:  26.20 | Vel:  0.53 | Action: 1 | Pred.Cost:    173.0
+Step 2300 | Pos:  26.38 | Vel:  1.24 | Action: 0 | Pred.Cost:    170.6
+Step 2350 | Pos:  27.10 | Vel:  2.18 | Action: 0 | Pred.Cost:     93.3
+Step 2400 | Pos:  27.59 | Vel: -0.27 | Action: 0 | Pred.Cost:     40.1
+Step 2450 | Pos:  28.10 | Vel:  1.93 | Action: 1 | Pred.Cost:    -21.3
+Step 2500 | Pos:  28.76 | Vel:  0.01 | Action: 1 | Pred.Cost:    -98.8
+Step 2550 | Pos:  29.17 | Vel:  1.47 | Action: 1 | Pred.Cost:    -65.7
+Step 2600 | Pos:  29.94 | Vel:  0.33 | Action: 1 | Pred.Cost:   -225.5
+
+✓ SUCCESS! Reached goal at step 2631
+
+Episode Summary:
+  Total Reward: 4798.47
+  Steps: 2632
+  Final Position: 30.01
+  Success: True
+numActiveThreads = 0
+stopping threads
+destroy semaphore
+semaphore destroyed
+Thread with taskId 0 exiting
+Thread TERMINATED
+destroy main semaphore
+main semaphore destroyed
+
+Overall Statistics:
+  Average Reward: 3116.48
+  Average Steps: 2023.00
+  Success Rate: 3/5 (60.0%)
+
+============================================================
+Training Complete!

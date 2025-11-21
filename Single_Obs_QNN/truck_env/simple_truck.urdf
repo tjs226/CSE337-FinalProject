@@ -1,0 +1,114 @@
+<?xml version="1.0" ?>
+<robot name="simple_truck">
+
+  <!-- Truck Body -->
+  <link name="truck_body">
+    <visual>
+      <geometry>
+        <box size="1.2 0.6 0.5"/> <!-- bigger body -->
+      </geometry>
+      <material name="red"/>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="1.2 0.6 0.5"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="3.0"/>
+      <origin xyz="0 0 0"/>
+      <inertia ixx="0.5" iyy="0.8" izz="0.6"/>
+    </inertial>
+  </link>
+
+  <!-- Wheels -->
+  <!-- Front wheels -->
+  <link name="wheel_front_left">
+    <visual>
+      <geometry><cylinder radius="0.25" length="0.12"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><cylinder radius="0.25" length="0.12"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+    </collision>
+    <inertial><mass value="1.0"/><inertia ixx="0.01" iyy="0.01" izz="0.01"/></inertial>
+  </link>
+
+  <link name="wheel_front_right">
+    <visual>
+      <geometry><cylinder radius="0.25" length="0.12"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><cylinder radius="0.25" length="0.12"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+    </collision>
+    <inertial><mass value="1.0"/><inertia ixx="0.01" iyy="0.01" izz="0.01"/></inertial>
+  </link>
+
+  <!-- Rear wheels (larger, powered for wheelies) -->
+  <link name="wheel_rear_left">
+    <visual>
+      <geometry><cylinder radius="0.35" length="0.15"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><cylinder radius="0.35" length="0.15"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+    </collision>
+    <inertial><mass value="1.5"/><inertia ixx="0.02" iyy="0.02" izz="0.02"/></inertial>
+  </link>
+
+  <link name="wheel_rear_right">
+    <visual>
+      <geometry><cylinder radius="0.35" length="0.15"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+      <material name="black"/>
+    </visual>
+    <collision>
+      <geometry><cylinder radius="0.35" length="0.15"/></geometry>
+      <origin rpy="1.5708 0 0"/>
+    </collision>
+    <inertial><mass value="1.5"/><inertia ixx="0.02" iyy="0.02" izz="0.02"/></inertial>
+  </link>
+
+  <!-- Joints -->
+  <!-- Front wheels spin freely -->
+  <joint name="joint_front_left" type="revolute">
+    <parent link="truck_body"/>
+    <child link="wheel_front_left"/>
+    <origin xyz="0.5 0.3 -0.25" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="0" lower="-1000" upper="1000"/>
+  </joint>
+
+  <joint name="joint_front_right" type="revolute">
+    <parent link="truck_body"/>
+    <child link="wheel_front_right"/>
+    <origin xyz="0.5 -0.3 -0.25" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="0" lower="-1000" upper="1000"/>
+  </joint>
+
+  <!-- Rear wheels powered -->
+  <joint name="joint_rear_left" type="revolute">
+    <parent link="truck_body"/>
+    <child link="wheel_rear_left"/>
+    <origin xyz="-0.5 0.3 -0.25" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="1000" lower="-1000" upper="1000"/>
+  </joint>
+
+  <joint name="joint_rear_right" type="revolute">
+    <parent link="truck_body"/>
+    <child link="wheel_rear_right"/>
+    <origin xyz="-0.5 -0.3 -0.25" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit effort="1000" lower="-1000" upper="1000"/>
+  </joint>
+
+</robot>

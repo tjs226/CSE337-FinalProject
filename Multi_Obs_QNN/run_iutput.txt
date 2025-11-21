@@ -1,0 +1,279 @@
+Episode 0 | Reward: 1228.23 | Epsilon: 0.997 | Steps: 1634 | Cleared: Obstacle 1
+Episode 1 | Reward: 1272.89 | Epsilon: 0.994 | Steps: 1776 | Cleared: Obstacle 1
+Episode 2 | Reward: 233.24 | Epsilon: 0.991 | Steps: 624
+Episode 3 | Reward: 185.84 | Epsilon: 0.988 | Steps: 582
+Episode 4 | Reward: 3604.82 | Epsilon: 0.985 | Steps: 3814 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 5 | Reward: 1176.60 | Epsilon: 0.982 | Steps: 1705 | Cleared: Obstacle 1
+Episode 6 | Reward: 235.25 | Epsilon: 0.979 | Steps: 646
+Episode 7 | Reward: 210.72 | Epsilon: 0.976 | Steps: 585
+Episode 8 | Reward: 3550.83 | Epsilon: 0.973 | Steps: 3924 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 9 | Reward: 1189.51 | Epsilon: 0.970 | Steps: 1642 | Cleared: Obstacle 1
+Episode 10 | Reward: 3639.52 | Epsilon: 0.967 | Steps: 3887 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 11 | Reward: 223.35 | Epsilon: 0.965 | Steps: 626
+Episode 12 | Reward: 1126.14 | Epsilon: 0.962 | Steps: 1602 | Cleared: Obstacle 1
+Episode 13 | Reward: 220.17 | Epsilon: 0.959 | Steps: 615
+Episode 14 | Reward: 234.24 | Epsilon: 0.956 | Steps: 632
+Episode 15 | Reward: 1159.85 | Epsilon: 0.953 | Steps: 1563 | Cleared: Obstacle 1
+Episode 16 | Reward: 3643.98 | Epsilon: 0.950 | Steps: 4207 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 17 | Reward: 233.33 | Epsilon: 0.947 | Steps: 621
+Episode 18 | Reward: 1162.43 | Epsilon: 0.945 | Steps: 1642 | Cleared: Obstacle 1
+Episode 19 | Reward: 193.49 | Epsilon: 0.942 | Steps: 567
+Episode 20 | Reward: 3798.25 | Epsilon: 0.939 | Steps: 4265 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 21 | Reward: 3591.18 | Epsilon: 0.936 | Steps: 3941 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 22 | Reward: 227.86 | Epsilon: 0.933 | Steps: 614
+Episode 23 | Reward: 1195.03 | Epsilon: 0.930 | Steps: 1623 | Cleared: Obstacle 1
+Episode 24 | Reward: 205.17 | Epsilon: 0.928 | Steps: 649
+Episode 25 | Reward: 224.11 | Epsilon: 0.925 | Steps: 630
+Episode 26 | Reward: 1505.75 | Epsilon: 0.922 | Steps: 2329 | Cleared: Obstacle 1
+Episode 27 | Reward: 1213.31 | Epsilon: 0.919 | Steps: 1632 | Cleared: Obstacle 1
+Episode 28 | Reward: 214.52 | Epsilon: 0.917 | Steps: 610
+Episode 29 | Reward: 1136.46 | Epsilon: 0.914 | Steps: 1619 | Cleared: Obstacle 1
+Episode 30 | Reward: 197.72 | Epsilon: 0.911 | Steps: 553
+Episode 31 | Reward: 1318.08 | Epsilon: 0.908 | Steps: 1610 | Cleared: Obstacle 1
+Episode 32 | Reward: 244.50 | Epsilon: 0.906 | Steps: 653
+Episode 33 | Reward: 252.12 | Epsilon: 0.903 | Steps: 657
+Episode 34 | Reward: 236.81 | Epsilon: 0.900 | Steps: 617
+Episode 35 | Reward: 222.27 | Epsilon: 0.897 | Steps: 617
+Episode 36 | Reward: 1105.33 | Epsilon: 0.895 | Steps: 1528 | Cleared: Obstacle 1
+Episode 37 | Reward: 1065.44 | Epsilon: 0.892 | Steps: 1603 | Cleared: Obstacle 1
+Episode 38 | Reward: 244.41 | Epsilon: 0.889 | Steps: 647
+Episode 39 | Reward: 3638.47 | Epsilon: 0.887 | Steps: 3917 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 40 | Reward: 1142.42 | Epsilon: 0.884 | Steps: 1732 | Cleared: Obstacle 1
+Episode 41 | Reward: 252.56 | Epsilon: 0.881 | Steps: 646
+Episode 42 | Reward: 2110.45 | Epsilon: 0.879 | Steps: 2326 | Cleared: Obstacle 1, Obstacle 2
+Episode 43 | Reward: 1155.96 | Epsilon: 0.876 | Steps: 1634 | Cleared: Obstacle 1
+Episode 44 | Reward: 1512.08 | Epsilon: 0.874 | Steps: 2043 | Cleared: Obstacle 1
+Episode 45 | Reward: 213.55 | Epsilon: 0.871 | Steps: 595
+Episode 46 | Reward: 210.86 | Epsilon: 0.868 | Steps: 609
+Episode 47 | Reward: 238.80 | Epsilon: 0.866 | Steps: 644
+Episode 48 | Reward: 218.39 | Epsilon: 0.863 | Steps: 608
+Episode 49 | Reward: 1122.57 | Epsilon: 0.861 | Steps: 1551 | Cleared: Obstacle 1
+Episode 50 | Reward: 2001.78 | Epsilon: 0.858 | Steps: 2032 | Cleared: Obstacle 1, Obstacle 2
+Episode 51 | Reward: 1188.15 | Epsilon: 0.855 | Steps: 1635 | Cleared: Obstacle 1
+Episode 52 | Reward: 1171.50 | Epsilon: 0.853 | Steps: 1662 | Cleared: Obstacle 1
+Episode 53 | Reward: 1176.78 | Epsilon: 0.850 | Steps: 1604 | Cleared: Obstacle 1
+Episode 54 | Reward: 222.52 | Epsilon: 0.848 | Steps: 616
+Episode 55 | Reward: 1280.98 | Epsilon: 0.845 | Steps: 1771 | Cleared: Obstacle 1
+Episode 56 | Reward: 3455.64 | Epsilon: 0.843 | Steps: 3912 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 57 | Reward: 217.62 | Epsilon: 0.840 | Steps: 587
+Episode 58 | Reward: 1208.39 | Epsilon: 0.838 | Steps: 1703 | Cleared: Obstacle 1
+Episode 59 | Reward: 1149.52 | Epsilon: 0.835 | Steps: 1510 | Cleared: Obstacle 1
+Episode 60 | Reward: 239.24 | Epsilon: 0.833 | Steps: 631
+Episode 61 | Reward: 229.64 | Epsilon: 0.830 | Steps: 632
+Episode 62 | Reward: 218.44 | Epsilon: 0.828 | Steps: 618
+Episode 63 | Reward: 1982.06 | Epsilon: 0.825 | Steps: 1945 | Cleared: Obstacle 1, Obstacle 2
+Episode 64 | Reward: 248.21 | Epsilon: 0.823 | Steps: 637
+Episode 65 | Reward: 193.93 | Epsilon: 0.820 | Steps: 586
+Episode 66 | Reward: 234.67 | Epsilon: 0.818 | Steps: 620
+Episode 67 | Reward: 3518.59 | Epsilon: 0.815 | Steps: 3821 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 68 | Reward: 245.33 | Epsilon: 0.813 | Steps: 642
+Episode 69 | Reward: 1255.17 | Epsilon: 0.810 | Steps: 1450 | Cleared: Obstacle 1
+Episode 70 | Reward: 211.08 | Epsilon: 0.808 | Steps: 594
+Episode 71 | Reward: 3519.12 | Epsilon: 0.805 | Steps: 3723 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 72 | Reward: 3544.17 | Epsilon: 0.803 | Steps: 3943 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 73 | Reward: 252.75 | Epsilon: 0.801 | Steps: 649
+Episode 74 | Reward: 3593.69 | Epsilon: 0.798 | Steps: 3938 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 75 | Reward: 1431.44 | Epsilon: 0.796 | Steps: 2038 | Cleared: Obstacle 1
+Episode 76 | Reward: 3506.15 | Epsilon: 0.793 | Steps: 3748 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 77 | Reward: 3595.08 | Epsilon: 0.791 | Steps: 3826 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 78 | Reward: 3734.67 | Epsilon: 0.789 | Steps: 4146 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 79 | Reward: 2030.22 | Epsilon: 0.786 | Steps: 2309 | Cleared: Obstacle 1, Obstacle 2
+Episode 80 | Reward: 221.32 | Epsilon: 0.784 | Steps: 634
+Episode 81 | Reward: 231.46 | Epsilon: 0.782 | Steps: 640
+Episode 82 | Reward: 1160.24 | Epsilon: 0.779 | Steps: 1631 | Cleared: Obstacle 1
+Episode 83 | Reward: 222.01 | Epsilon: 0.777 | Steps: 627
+Episode 84 | Reward: 225.84 | Epsilon: 0.775 | Steps: 616
+Episode 85 | Reward: 3931.43 | Epsilon: 0.772 | Steps: 4555 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 86 | Reward: 1145.64 | Epsilon: 0.770 | Steps: 1541 | Cleared: Obstacle 1
+Episode 87 | Reward: 227.45 | Epsilon: 0.768 | Steps: 635
+Episode 88 | Reward: 206.82 | Epsilon: 0.765 | Steps: 661
+Episode 89 | Reward: 200.13 | Epsilon: 0.763 | Steps: 589
+Episode 90 | Reward: 240.04 | Epsilon: 0.761 | Steps: 649
+Episode 91 | Reward: 227.80 | Epsilon: 0.758 | Steps: 632
+Episode 92 | Reward: 239.49 | Epsilon: 0.756 | Steps: 646
+Episode 93 | Reward: 215.56 | Epsilon: 0.754 | Steps: 599
+Episode 94 | Reward: 213.99 | Epsilon: 0.752 | Steps: 616
+Episode 95 | Reward: 254.43 | Epsilon: 0.749 | Steps: 659
+Episode 96 | Reward: 1165.90 | Epsilon: 0.747 | Steps: 1437 | Cleared: Obstacle 1
+Episode 97 | Reward: 3590.00 | Epsilon: 0.745 | Steps: 3709 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 98 | Reward: 3550.05 | Epsilon: 0.743 | Steps: 3675 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 99 | Reward: 226.79 | Epsilon: 0.740 | Steps: 622
+Episode 100 | Reward: 234.20 | Epsilon: 0.738 | Steps: 643
+Episode 101 | Reward: 225.40 | Epsilon: 0.736 | Steps: 620
+Episode 102 | Reward: 223.34 | Epsilon: 0.734 | Steps: 636
+Episode 103 | Reward: 1114.95 | Epsilon: 0.732 | Steps: 1479 | Cleared: Obstacle 1
+Episode 104 | Reward: 224.76 | Epsilon: 0.729 | Steps: 645
+Episode 105 | Reward: 3660.67 | Epsilon: 0.727 | Steps: 4245 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 106 | Reward: 1239.98 | Epsilon: 0.725 | Steps: 1597 | Cleared: Obstacle 1
+Episode 107 | Reward: 227.92 | Epsilon: 0.723 | Steps: 643
+Episode 108 | Reward: 187.78 | Epsilon: 0.721 | Steps: 525
+Episode 109 | Reward: 213.76 | Epsilon: 0.719 | Steps: 607
+Episode 110 | Reward: 236.94 | Epsilon: 0.716 | Steps: 645
+Episode 111 | Reward: 1242.80 | Epsilon: 0.714 | Steps: 1583 | Cleared: Obstacle 1
+Episode 112 | Reward: 234.44 | Epsilon: 0.712 | Steps: 636
+Episode 113 | Reward: 212.83 | Epsilon: 0.710 | Steps: 592
+Episode 114 | Reward: 1189.56 | Epsilon: 0.708 | Steps: 1498 | Cleared: Obstacle 1
+Episode 115 | Reward: 197.46 | Epsilon: 0.706 | Steps: 582
+Episode 116 | Reward: 3545.67 | Epsilon: 0.704 | Steps: 3923 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 117 | Reward: 214.02 | Epsilon: 0.702 | Steps: 614
+Episode 118 | Reward: 238.02 | Epsilon: 0.699 | Steps: 640
+Episode 119 | Reward: 1114.77 | Epsilon: 0.697 | Steps: 10000 | Cleared: Obstacle 1
+Episode 120 | Reward: 219.84 | Epsilon: 0.695 | Steps: 617
+Episode 121 | Reward: 241.40 | Epsilon: 0.693 | Steps: 647
+Episode 122 | Reward: 2122.25 | Epsilon: 0.691 | Steps: 2320 | Cleared: Obstacle 1, Obstacle 2
+Episode 123 | Reward: 215.01 | Epsilon: 0.689 | Steps: 591
+Episode 124 | Reward: 3820.11 | Epsilon: 0.687 | Steps: 4362 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 125 | Reward: 242.26 | Epsilon: 0.685 | Steps: 636
+Episode 126 | Reward: 3619.75 | Epsilon: 0.683 | Steps: 3838 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 127 | Reward: 219.66 | Epsilon: 0.681 | Steps: 615
+Episode 128 | Reward: 221.04 | Epsilon: 0.679 | Steps: 654
+Episode 129 | Reward: 3811.51 | Epsilon: 0.677 | Steps: 4348 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 130 | Reward: 253.91 | Epsilon: 0.675 | Steps: 657
+Episode 131 | Reward: 3859.35 | Epsilon: 0.673 | Steps: 10000
+Episode 132 | Reward: 1200.97 | Epsilon: 0.671 | Steps: 1631 | Cleared: Obstacle 1
+Episode 133 | Reward: 940.35 | Epsilon: 0.669 | Steps: 994 | Cleared: Obstacle 1
+Episode 134 | Reward: 1138.45 | Epsilon: 0.667 | Steps: 1571 | Cleared: Obstacle 1
+Episode 135 | Reward: 254.69 | Epsilon: 0.665 | Steps: 632
+Episode 136 | Reward: 209.81 | Epsilon: 0.663 | Steps: 538
+Episode 137 | Reward: 221.38 | Epsilon: 0.661 | Steps: 612
+Episode 138 | Reward: 235.04 | Epsilon: 0.659 | Steps: 630
+Episode 139 | Reward: 239.59 | Epsilon: 0.657 | Steps: 630
+Episode 140 | Reward: 217.33 | Epsilon: 0.655 | Steps: 678
+Episode 141 | Reward: 201.59 | Epsilon: 0.653 | Steps: 593
+Episode 142 | Reward: 3659.77 | Epsilon: 0.651 | Steps: 3813 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 143 | Reward: 1162.66 | Epsilon: 0.649 | Steps: 1524 | Cleared: Obstacle 1
+Episode 144 | Reward: 3906.81 | Epsilon: 0.647 | Steps: 4638 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 145 | Reward: 222.23 | Epsilon: 0.645 | Steps: 611
+Episode 146 | Reward: 205.41 | Epsilon: 0.643 | Steps: 596
+Episode 147 | Reward: 212.70 | Epsilon: 0.641 | Steps: 611
+Episode 148 | Reward: 253.91 | Epsilon: 0.639 | Steps: 657
+Episode 149 | Reward: 1212.90 | Epsilon: 0.637 | Steps: 1649 | Cleared: Obstacle 1
+Episode 150 | Reward: 260.48 | Epsilon: 0.635 | Steps: 664
+Episode 151 | Reward: 232.00 | Epsilon: 0.633 | Steps: 632
+Episode 152 | Reward: 1154.64 | Epsilon: 0.631 | Steps: 1623 | Cleared: Obstacle 1
+Episode 153 | Reward: 969.34 | Epsilon: 0.630 | Steps: 1083 | Cleared: Obstacle 1
+Episode 154 | Reward: 1183.36 | Epsilon: 0.628 | Steps: 1605 | Cleared: Obstacle 1
+Episode 155 | Reward: 1151.84 | Epsilon: 0.626 | Steps: 1688 | Cleared: Obstacle 1
+Episode 156 | Reward: 211.39 | Epsilon: 0.624 | Steps: 611
+Episode 157 | Reward: 1177.30 | Epsilon: 0.622 | Steps: 1492 | Cleared: Obstacle 1
+Episode 158 | Reward: 229.00 | Epsilon: 0.620 | Steps: 635
+Episode 159 | Reward: 206.54 | Epsilon: 0.618 | Steps: 606
+Episode 160 | Reward: 199.78 | Epsilon: 0.616 | Steps: 566
+Episode 161 | Reward: 241.51 | Epsilon: 0.615 | Steps: 630
+Episode 162 | Reward: 1135.55 | Epsilon: 0.613 | Steps: 1452 | Cleared: Obstacle 1
+Episode 163 | Reward: 241.69 | Epsilon: 0.611 | Steps: 638
+Episode 164 | Reward: 219.56 | Epsilon: 0.609 | Steps: 619
+Episode 165 | Reward: 216.71 | Epsilon: 0.607 | Steps: 605
+Episode 166 | Reward: 222.70 | Epsilon: 0.605 | Steps: 615
+Episode 167 | Reward: 3910.68 | Epsilon: 0.604 | Steps: 4710 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 168 | Reward: 1192.09 | Epsilon: 0.602 | Steps: 1505 | Cleared: Obstacle 1
+Episode 169 | Reward: 215.55 | Epsilon: 0.600 | Steps: 539
+Episode 170 | Reward: 226.47 | Epsilon: 0.598 | Steps: 624
+Episode 171 | Reward: 234.79 | Epsilon: 0.596 | Steps: 639
+Episode 172 | Reward: 1560.68 | Epsilon: 0.595 | Steps: 2100 | Cleared: Obstacle 1
+Episode 173 | Reward: 166.78 | Epsilon: 0.593 | Steps: 532
+Episode 174 | Reward: 3518.02 | Epsilon: 0.591 | Steps: 3722 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 175 | Reward: 236.34 | Epsilon: 0.589 | Steps: 732
+Episode 176 | Reward: 264.48 | Epsilon: 0.588 | Steps: 747
+Episode 177 | Reward: 243.79 | Epsilon: 0.586 | Steps: 712
+Episode 178 | Reward: 3568.13 | Epsilon: 0.584 | Steps: 4032 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 179 | Reward: 1178.95 | Epsilon: 0.582 | Steps: 1779 | Cleared: Obstacle 1
+Episode 180 | Reward: 222.04 | Epsilon: 0.581 | Steps: 700
+Episode 181 | Reward: 1199.15 | Epsilon: 0.579 | Steps: 1783 | Cleared: Obstacle 1
+Episode 182 | Reward: 223.33 | Epsilon: 0.577 | Steps: 676
+Episode 183 | Reward: 1184.14 | Epsilon: 0.575 | Steps: 1725 | Cleared: Obstacle 1
+Episode 184 | Reward: 331.45 | Epsilon: 0.574 | Steps: 631
+Episode 185 | Reward: 201.25 | Epsilon: 0.572 | Steps: 465
+Episode 186 | Reward: 169.28 | Epsilon: 0.570 | Steps: 418
+Episode 187 | Reward: 273.51 | Epsilon: 0.568 | Steps: 561
+Episode 188 | Reward: 451.26 | Epsilon: 0.567 | Steps: 786
+Episode 189 | Reward: 1183.73 | Epsilon: 0.565 | Steps: 1589 | Cleared: Obstacle 1
+Episode 190 | Reward: 167.42 | Epsilon: 0.563 | Steps: 414
+Episode 191 | Reward: 199.70 | Epsilon: 0.562 | Steps: 461
+Episode 192 | Reward: 1129.90 | Epsilon: 0.560 | Steps: 1540 | Cleared: Obstacle 1
+Episode 193 | Reward: 196.28 | Epsilon: 0.558 | Steps: 456
+Episode 194 | Reward: 439.57 | Epsilon: 0.557 | Steps: 729
+Episode 195 | Reward: 371.71 | Epsilon: 0.555 | Steps: 666
+Episode 196 | Reward: 196.94 | Epsilon: 0.553 | Steps: 520
+Episode 197 | Reward: 1162.51 | Epsilon: 0.552 | Steps: 1516 | Cleared: Obstacle 1
+Episode 198 | Reward: 204.94 | Epsilon: 0.550 | Steps: 593
+Episode 199 | Reward: 297.90 | Epsilon: 0.548 | Steps: 592
+Episode 200 | Reward: 1965.63 | Epsilon: 0.547 | Steps: 2080 | Cleared: Obstacle 1, Obstacle 2
+Episode 201 | Reward: 1148.89 | Epsilon: 0.545 | Steps: 1672 | Cleared: Obstacle 1
+Episode 202 | Reward: 1125.99 | Epsilon: 0.543 | Steps: 1750 | Cleared: Obstacle 1
+Episode 203 | Reward: 1136.63 | Epsilon: 0.542 | Steps: 1536 | Cleared: Obstacle 1
+Episode 204 | Reward: 228.22 | Epsilon: 0.540 | Steps: 556
+Episode 205 | Reward: 445.83 | Epsilon: 0.539 | Steps: 736
+Episode 206 | Reward: 182.91 | Epsilon: 0.537 | Steps: 438
+Episode 207 | Reward: 385.18 | Epsilon: 0.535 | Steps: 679
+Episode 208 | Reward: 215.31 | Epsilon: 0.534 | Steps: 611
+Episode 209 | Reward: 202.85 | Epsilon: 0.532 | Steps: 571
+Episode 210 | Reward: 997.04 | Epsilon: 0.530 | Steps: 1058 | Cleared: Obstacle 1
+Episode 211 | Reward: 261.16 | Epsilon: 0.529 | Steps: 545
+Episode 212 | Reward: 244.53 | Epsilon: 0.527 | Steps: 696
+Episode 213 | Reward: 239.76 | Epsilon: 0.526 | Steps: 707
+Episode 214 | Reward: 249.42 | Epsilon: 0.524 | Steps: 722
+Episode 215 | Reward: 3607.02 | Epsilon: 0.523 | Steps: 4473 | Cleared: Obstacle 1, Obstacle 2 | ✓ FINISHED COURSE!
+Episode 216 | Reward: 262.88 | Epsilon: 0.521 | Steps: 729
+Episode 217 | Reward: 244.10 | Epsilon: 0.519 | Steps: 707
+Episode 218 | Reward: 184.58 | Epsilon: 0.518 | Steps: 691
+Episode 219 | Reward: 176.13 | Epsilon: 0.516 | Steps: 427
+Episode 220 | Reward: 201.97 | Epsilon: 0.515 | Steps: 465
+Episode 221 | Reward: 158.79 | Epsilon: 0.513 | Steps: 401
+Episode 222 | Reward: 259.93 | Epsilon: 0.512 | Steps: 545
+Episode 223 | Reward: 145.17 | Epsilon: 0.510 | Steps: 379
+Episode 224 | Reward: 161.01 | Epsilon: 0.509 | Steps: 404
+Episode 225 | Reward: 338.40 | Epsilon: 0.507 | Steps: 635
+Episode 226 | Reward: 278.05 | Epsilon: 0.506 | Steps: 567
+Episode 227 | Reward: 183.55 | Epsilon: 0.504 | Steps: 438
+Episode 228 | Reward: 217.32 | Epsilon: 0.503 | Steps: 487
+Episode 229 | Reward: 217.16 | Epsilon: 0.501 | Steps: 485
+Episode 230 | Reward: 181.98 | Epsilon: 0.500 | Steps: 436
+Episode 231 | Reward: 164.20 | Epsilon: 0.498 | Steps: 409
+Episode 232 | Reward: 227.30 | Epsilon: 0.497 | Steps: 500
+Episode 233 | Reward: 160.94 | Epsilon: 0.495 | Steps: 404
+Episode 234 | Reward: 234.95 | Epsilon: 0.494 | Steps: 510
+Episode 235 | Reward: 151.53 | Epsilon: 0.492 | Steps: 389
+Episode 236 | Reward: 151.88 | Epsilon: 0.491 | Steps: 390
+Episode 237 | Reward: 166.37 | Epsilon: 0.489 | Steps: 412
+Episode 238 | Reward: 166.48 | Epsilon: 0.488 | Steps: 412
+Episode 239 | Reward: 133.43 | Epsilon: 0.486 | Steps: 360
+Episode 240 | Reward: 166.70 | Epsilon: 0.485 | Steps: 413
+Episode 241 | Reward: 179.93 | Epsilon: 0.483 | Steps: 432
+Episode 242 | Reward: 155.38 | Epsilon: 0.482 | Steps: 396
+Episode 243 | Reward: 202.86 | Epsilon: 0.480 | Steps: 465
+Episode 244 | Reward: 224.07 | Epsilon: 0.479 | Steps: 496
+Episode 245 | Reward: 243.00 | Epsilon: 0.478 | Steps: 523
+Episode 246 | Reward: 155.72 | Epsilon: 0.476 | Steps: 396
+Episode 247 | Reward: 210.67 | Epsilon: 0.475 | Steps: 476
+Episode 248 | Reward: 160.61 | Epsilon: 0.473 | Steps: 404
+Episode 249 | Reward: 234.14 | Epsilon: 0.472 | Steps: 510
+Episode 250 | Reward: 202.87 | Epsilon: 0.470 | Steps: 467
+Episode 251 | Reward: 160.56 | Epsilon: 0.469 | Steps: 403
+Episode 252 | Reward: 153.27 | Epsilon: 0.468 | Steps: 392
+Episode 253 | Reward: 161.96 | Epsilon: 0.466 | Steps: 405
+Episode 254 | Reward: 174.78 | Epsilon: 0.465 | Steps: 425
+Episode 255 | Reward: 150.19 | Epsilon: 0.463 | Steps: 387
+Episode 256 | Reward: 218.31 | Epsilon: 0.462 | Steps: 489
+Episode 257 | Reward: 146.43 | Epsilon: 0.461 | Steps: 381
+Episode 258 | Reward: 179.13 | Epsilon: 0.459 | Steps: 431
+Episode 259 | Reward: 199.88 | Epsilon: 0.458 | Steps: 462
+Episode 260 | Reward: 178.58 | Epsilon: 0.456 | Steps: 430
+Episode 261 | Reward: 136.51 | Epsilon: 0.455 | Steps: 365
+Episode 262 | Reward: 163.86 | Epsilon: 0.454 | Steps: 408
+Episode 263 | Reward: 189.57 | Epsilon: 0.452 | Steps: 447
+Episode 264 | Reward: 158.16 | Epsilon: 0.451 | Steps: 400
+Episode 265 | Reward: 193.70 | Epsilon: 0.450 | Steps: 454
+Episode 266 | Reward: 132.20 | Epsilon: 0.448 | Steps: 358
+Episode 267 | Reward: 165.02 | Epsilon: 0.447 | Steps: 410
+Episode 268 | Reward: 172.76 | Epsilon: 0.446 | Steps: 422
+Episode 269 | Reward: 137.93 | Epsilon: 0.444 | Steps: 368
+Episode 270 | Reward: 149.42 | Epsilon: 0.443 | Steps: 387
+Episode 271 | Reward: 174.96 | Epsilon: 0.442 | Steps: 425
+Episode 272 | Reward: 163.31 | Epsilon: 0.440 | Steps: 408
+Episode 273 | Reward: 256.84 | Epsilon: 0.439 | Steps: 541
+Episode 274 | Reward: 166.21 | Epsilon: 0.438 | Steps: 412
+Episode 275 | Reward: 156.22 | Epsilon: 0.436 | Steps: 396
+Episode 276 | Reward: 165.67 | Epsilon: 0.435 | Steps: 411
+Episode 277 | Reward: 141.30 | Epsilon: 0.434 | Steps: 373
+Episode 278 | Reward: 237.31 | Epsilon: 0.432 | Steps: 568
