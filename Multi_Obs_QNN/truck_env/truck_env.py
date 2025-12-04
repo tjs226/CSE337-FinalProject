@@ -23,9 +23,9 @@ class SimpleTruckEnv(gym.Env):
         self.torque = 200  # Base torque for slow/medium speeds
         self.velocities = [4, 6, 8]  # slow, medium, fast
         self.action_space = spaces.Discrete(len(self.velocities))
-        self.truck_mass = 2.3  # Slightly lighter but not too light
-        self.linear_damping = 0.04  # Moderate resistance
-        self.angular_damping = 0.20  # More stability (was 0.15)
+        self.truck_mass = 2.3  
+        self.linear_damping = 0.04 
+        self.angular_damping = 0.20  
 
         # Load plane with friction
         self.plane = p.loadURDF("plane.urdf")
