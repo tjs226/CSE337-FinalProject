@@ -7,7 +7,7 @@ from collections import deque
 import matplotlib.pyplot as plt
 from truck_env.truck_env import SimpleTruckEnv
 
-STATE_SIZE = 6
+STATE_SIZE = 6 # 6 dim. state vector
 ACTION_SIZE = 3 # 3 speeds (no breaking)
 GAMMA = 0.99
 ALPHA = 0.001
@@ -102,7 +102,7 @@ def main():
     plt.plot(rewards_list)
     plt.xlabel("Episode")
     plt.ylabel("Reward")
-    plt.title("Monster Truck RL Training")
+    plt.title("QNN Single Obs")
     plt.show()
 
 if __name__ == "__main__":

@@ -3,26 +3,14 @@ import matplotlib.pyplot as plt
 from truck_env.truck_env import SimpleTruckEnv
 
 # MPC Parameters  
-H = 60  # Planning horizon (increased to see obstacles earlier)
-N_SEQ = 200  # Number of random action sequences (increased for better optimization)
-MAX_EPISODES = 10  # Number of episodes to test
-MAX_STEPS_PER_EPISODE = 3000
-
+H = 60  
+N_SEQ = 200  
+MAX_EPISODES = 10  
+MAX_STEPS_PER_EPISODE = 6000
 ACTION_SIZE = 3  # 3 speeds: slow (0), medium (1), fast (2)
 
 
 def truck_dynamics_model(state, action, env):
-    """
-    Simplified dynamics model for the truck.
-    
-    Args:
-        state: Current state [x_pos, z_pos, x_vel, pitch, roll, ang_vel, dist1, dist2, dist3]
-        action: Action to take (0, 1, or 2)
-        env: Environment instance (for physics simulation)
-    
-    Returns:
-        next_state: Predicted next state
-    """
     x_pos, z_pos, x_vel, pitch, roll, ang_vel, dist1, dist2, dist3 = state
     
     # Velocity predictions based on action
@@ -30,7 +18,6 @@ def truck_dynamics_model(state, action, env):
     target_velocity = velocities[action]
     
     # Simple physics approximation
-    # Acceleration towards target velocity
     acceleration_factor = 0.3
     if action == 2:  # Fast speed accelerates quicker
         acceleration_factor = 0.4
@@ -39,8 +26,6 @@ def truck_dynamics_model(state, action, env):
     # Position update
     x_pos_new = x_pos + x_vel_new * (1/240)  # Using env time step
     
-    # Height and orientation changes (simplified)
-    # Check if near an obstacle
     min_dist = min(dist1, dist2, dist3)
     
     # Fast speed (action 2) causes wheelies - MORE pronounced near obstacles
@@ -55,8 +40,8 @@ def truck_dynamics_model(state, action, env):
         pitch_new = pitch + 0.02  # Medium speed also causes some pitch
         z_pos_new = z_pos + 0.01
     else:
-        pitch_new = pitch * 0.95  # Damping back to level
-        z_pos_new = z_pos * 0.98  # Settling back down
+        pitch_new = pitch * 0.95 
+        z_pos_new = z_pos * 0.98 
     
     # Angular velocity damping
     ang_vel_new = ang_vel * 0.9
@@ -79,19 +64,7 @@ def truck_dynamics_model(state, action, env):
 
 
 def cost_function(state, action, goal_x=30.0):
-    """
-    Cost function for the truck MPC.
-    Lower cost is better.
-    
-    Args:
-        state: Current state
-        action: Current action
-        goal_x: Goal x position (finish line)
-    
-    Returns:
-        cost: Scalar cost value
-    """
-    x_pos, z_pos, x_vel, pitch, roll, ang_vel, dist1, dist2, dist3 = state
+    x_pos, z_pos, x_vel, pitch, roll, ang_vel, dist1, dist2, dist3 = state # distance to each obs 
     
     cost = 0.0
     
@@ -176,18 +149,6 @@ def cost_function(state, action, goal_x=30.0):
 
 
 def roll_out_trajectory(state, action_sequence, env):
-    """
-    Simulate a trajectory given an action sequence.
-    
-    Args:
-        state: Initial state
-        action_sequence: Sequence of actions to simulate
-        env: Environment instance
-    
-    Returns:
-        trajectory: List of states
-        total_cost: Cumulative cost of the trajectory
-    """
     s = state.copy()
     trajectory = [s.copy()]
     H = len(action_sequence)
@@ -212,21 +173,6 @@ def roll_out_trajectory(state, action_sequence, env):
 
 
 def mpc_action(state, env, H=H, N_seq=N_SEQ, plot=False, plot_best=5):
-    """
-    Model Predictive Control using Random Shooting.
-    
-    Args:
-        state: Current state
-        env: Environment instance
-        H: Planning horizon
-        N_seq: Number of random sequences to sample
-        plot: Whether to plot trajectories
-        plot_best: Number of best trajectories to plot
-    
-    Returns:
-        best_action: Optimal action to take
-        predicted_cost: Cost of best trajectory
-    """
     # 1. Sample random action sequences
     # Each action is discrete: 0 (slow), 1 (medium), 2 (fast)
     action_sequences = np.random.randint(0, ACTION_SIZE, size=(N_seq, H))
@@ -243,7 +189,7 @@ def mpc_action(state, env, H=H, N_seq=N_SEQ, plot=False, plot_best=5):
     # 3. Select best trajectories (lowest cost)
     best_indices = np.argsort(costs)[:plot_best]
     
-    # Plotting (optional)
+    # Plotting 
     if plot:
         plt.figure(figsize=(12, 5))
         
@@ -282,20 +228,6 @@ def mpc_action(state, env, H=H, N_seq=N_SEQ, plot=False, plot_best=5):
 
 
 def run_episode(env, episode_num, render=True):
-    """
-    Run a single episode using MPC.
-    
-    Args:
-        env: Environment instance
-        episode_num: Current episode number
-        render: Whether to render the environment
-    
-    Returns:
-        total_reward: Total reward accumulated
-        steps: Number of steps taken
-        success: Whether the truck reached the goal
-        trajectory: Episode trajectory
-    """
     obs, _ = env.reset()
     total_reward = 0.0
     steps = 0
@@ -395,19 +327,6 @@ def plot_episode_results(results):
 
 
 def main():
-    """
-    Main training loop for Random Shooting MPC-based truck control.
-    """
-    print("="*60)
-    print("Monster Truck MPC Controller")
-    print("Using Random Shooting MPC")
-    print("="*60)
-    print(f"\nMPC Parameters:")
-    print(f"  Planning Horizon (H): {H}")
-    print(f"  Number of Sequences (N_seq): {N_SEQ}")
-    print(f"  Max Episodes: {MAX_EPISODES}")
-    print(f"  Max Steps per Episode: {MAX_STEPS_PER_EPISODE}")
-    
     # Create environment
     env = SimpleTruckEnv(track_length=30.0, render_mode="human")
     

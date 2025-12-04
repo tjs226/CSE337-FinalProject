@@ -21,7 +21,7 @@
     </inertial>
   </link>
 
-  <!-- Wheels (wider) -->
+  <!-- Wheels -->
   <link name="wheel_front_left">
     <visual>
       <geometry><cylinder radius="0.15" length="0.1"/></geometry>

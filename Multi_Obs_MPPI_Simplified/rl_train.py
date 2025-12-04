@@ -3,26 +3,15 @@ import matplotlib.pyplot as plt
 from truck_env.truck_env import SimpleTruckEnv
 
 # MPC Parameters
-H = 18  # Planning horizon (number of steps to look ahead) (worked well at 25)
+H = 10  # Planning horizon (number of steps to look ahead) (worked well at 10)
 N_SEQ = 100  # Number of random action sequences to sample
-MAX_EPISODES = 5  # Number of episodes to test
-MAX_STEPS_PER_EPISODE = 3500
-
+MAX_EPISODES = 500  # Number of episodes to test
+MAX_STEPS_PER_EPISODE = 6000
 ACTION_SIZE = 3  # 3 speeds: slow (0), medium (1), fast (2)
 
 
-class MPPIController:
-    """
-    Model Predictive Path Integral Controller (Simplified Version)
-    Maintains a persistent mean action sequence and samples around it.
-    """
-    def __init__(self, H=30, N_seq=100, sigma=0.5):
-        """
-        Args:
-            H: Planning horizon
-            N_seq: Number of action sequences to sample
-            sigma: Standard deviation for Gaussian noise sampling
-        """
+class MPPIController:  
+    def __init__(self, H=30, N_seq=100, sigma=0.5): # some deffault args if i forget to delcare them :)
         self.H = H
         self.N_seq = N_seq
         self.sigma = sigma
@@ -31,19 +20,6 @@ class MPPIController:
         self.U_mean = np.ones(H, dtype=int)  # Initialize to medium speed
         
     def action(self, state, env, plot=False, plot_best=5):
-        """
-        Select action using MPPI algorithm.
-        
-        Args:
-            state: Current state
-            env: Environment instance
-            plot: Whether to plot trajectories
-            plot_best: Number of best trajectories to plot
-            
-        Returns:
-            best_action: Action to take
-            best_cost: Cost of best trajectory
-        """
         H, N_seq, sigma = self.H, self.N_seq, self.sigma
         
         # 0. Shift previous mean sequence (warm start - reuse previous solution)
@@ -51,7 +27,6 @@ class MPPIController:
         self.U_mean[-1] = 1  # Default to medium speed for new last action
         
         # 1. Sample action sequences with Gaussian noise around mean
-        # For discrete actions, we'll sample continuous then round/clip
         U_samples = np.zeros((N_seq, H), dtype=int)
         for i in range(N_seq):
             # Add Gaussian noise and clip to valid action range
@@ -67,44 +42,12 @@ class MPPIController:
             all_trajectories.append(trajectory)
             costs[i] = total_cost
         
-        # 3. Select the best trajectory (lowest cost) - Simplified MPPI
+        # 3. Select the best trajectory (lowest cost) - Simplified Version !!!!!!!!!!!!
         best_idx = np.argmin(costs)
         best_sequence = U_samples[best_idx]
         
         # Update mean for next iteration
         self.U_mean = best_sequence.copy()
-        
-        # Optional plotting
-        if plot:
-            best_indices = np.argsort(costs)[:plot_best]
-            plt.figure(figsize=(12, 5))
-            
-            # Plot 1: Position over time
-            plt.subplot(1, 2, 1)
-            for idx in best_indices:
-                traj = all_trajectories[idx]
-                plt.plot(traj[:, 0], label=f'Seq {idx}: cost={costs[idx]:.1f}')
-            plt.axhline(y=30.0, color='g', linestyle='--', label='Goal')
-            plt.xlabel('Time Step')
-            plt.ylabel('X Position')
-            plt.title('MPPI Predicted Trajectories - Position')
-            plt.legend()
-            plt.grid(True)
-            
-            # Plot 2: Height over time
-            plt.subplot(1, 2, 2)
-            for idx in best_indices:
-                traj = all_trajectories[idx]
-                plt.plot(traj[:, 1], label=f'Seq {idx}')
-            plt.xlabel('Time Step')
-            plt.ylabel('Z Position (Height)')
-            plt.title('MPPI Predicted Trajectories - Height')
-            plt.legend()
-            plt.grid(True)
-            
-            plt.tight_layout()
-            plt.savefig('mppi_trajectories.png')
-            plt.close()
         
         # 4. Return the first action of the best sequence
         best_action = best_sequence[0]
@@ -115,16 +58,7 @@ class MPPIController:
 
 
 def truck_dynamics_model(state, action, env):
-    """
-    Simplified dynamics model for the truck.
-    Args:
-        state: Current state [x_pos, z_pos, x_vel, pitch, roll, ang_vel, dist1, dist2]
-        action: Action to take (0, 1, or 2)
-        env: Environment instance (for physics simulation)
-    
-    Returns:
-        next_state: Predicted next state
-    """
+
     x_pos, z_pos, x_vel, pitch, roll, ang_vel, dist1, dist2 = state
 
     velocities = [4, 6, 8]  # slow, medium, fast
@@ -168,15 +102,6 @@ def truck_dynamics_model(state, action, env):
 
 
 def cost_function(state, action, goal_x=30.0):
-    """
-    Cost function for the truck MPC.
-    Args:
-        state: Current state
-        action: Current action
-        goal_x: Goal x position (finish line)
-    Returns:
-        cost: Scalar cost value
-    """
     x_pos, z_pos, x_vel, pitch, roll, ang_vel, dist1, dist2 = state
     cost = 0.0
     distance_to_goal = goal_x - x_pos
@@ -235,16 +160,6 @@ def cost_function(state, action, goal_x=30.0):
     return cost
 
 def roll_out_trajectory(state, action_sequence, env):
-    """
-    Simulate a trajectory given an action sequence.
-    Args:
-        state: Initial state
-        action_sequence: Sequence of actions to simulate
-        env: Environment instance
-    Returns:
-        trajectory: List of states
-        total_cost: Cumulative cost of the trajectory
-    """
     s = state.copy()
     trajectory = [s.copy()]
     H = len(action_sequence)
@@ -317,19 +232,6 @@ def mpc_action(state, env, H=H, N_seq=N_SEQ, plot=False, plot_best=5):
 
 
 def run_episode(env, episode_num, render=True):
-    """
-    Run a single episode using MPC.
-    
-    Args:
-        env: Environment instance
-        episode_num: Current episode number
-        render: Whether to render the environment
-    
-    Returns:
-        total_reward: Total reward accumulated
-        steps: Number of steps taken
-        success: Whether the truck reached the goal
-    """
     obs, _ = env.reset()
     total_reward = 0.0
     steps = 0
@@ -346,12 +248,6 @@ def run_episode(env, episode_num, render=True):
         plot_trajectories = (t % 100 == 0)  # Plot every 100 steps
         action, predicted_cost = mpc_action(obs, env, H=H, N_seq=N_SEQ, plot=plot_trajectories)
         
-        # Log progress every 50 steps
-        if t % 50 == 0:
-            print(f"Step {t:4d} | Pos: {obs[0]:6.2f} | Vel: {obs[2]:5.2f} | "
-                  f"Action: {action} | Pred.Cost: {predicted_cost:8.1f}")
-        
-        # Execute action in environment
         next_obs, reward, done, _, _ = env.step(action)
         
         trajectory.append([obs, action, reward])
@@ -384,21 +280,6 @@ def run_episode(env, episode_num, render=True):
 
 
 def run_mppi_episode(env, mppi_controller, episode_num, render=True):
-    """
-    Run a single episode using MPPI controller.
-    
-    Args:
-        env: Environment instance
-        mppi_controller: MPPIController instance
-        episode_num: Current episode number
-        render: Whether to render the environment
-    
-    Returns:
-        total_reward: Total reward accumulated
-        steps: Number of steps taken
-        success: Whether the truck reached the goal
-        trajectory: List of [state, action, reward] tuples
-    """
     obs, _ = env.reset()
     total_reward = 0.0
     steps = 0
@@ -414,13 +295,7 @@ def run_mppi_episode(env, mppi_controller, episode_num, render=True):
         # Use MPPI to select action
         plot_trajectories = (t % 100 == 0)  # Plot every 100 steps
         action, predicted_cost = mppi_controller.action(obs, env, plot=plot_trajectories)
-        
-        # Log progress every 50 steps
-        if t % 50 == 0:
-            print(f"Step {t:4d} | Pos: {obs[0]:6.2f} | Vel: {obs[2]:5.2f} | "
-                  f"Action: {action} | Pred.Cost: {predicted_cost:8.1f}")
-        
-        # Execute action in environment
+
         next_obs, reward, done, _, _ = env.step(action)
         
         trajectory.append([obs, action, reward])
@@ -453,12 +328,6 @@ def run_mppi_episode(env, mppi_controller, episode_num, render=True):
 
 
 def plot_episode_results(results):
-    """
-    Plot results across episodes.
-    
-    Args:
-        results: List of (reward, steps, success) tuples
-    """
     rewards = [r[0] for r in results]
     steps = [r[1] for r in results]
     successes = [r[2] for r in results]
@@ -502,26 +371,15 @@ def main():
     Main training loop for MPC/MPPI-based truck control.
     """
     # Choose controller type: "MPC" or "MPPI"
-    CONTROLLER_TYPE = "MPPI"  # Change this to "MPC" to use random shooting
-    
-    print("="*60)
-    print("Monster Truck Controller")
-    print(f"Using {CONTROLLER_TYPE}")
-    print("="*60)
-    print(f"\nParameters:")
-    print(f"  Planning Horizon (H): {H}")
-    print(f"  Number of Sequences (N_seq): {N_SEQ}")
-    print(f"  Max Episodes: {MAX_EPISODES}")
-    print(f"  Max Steps per Episode: {MAX_STEPS_PER_EPISODE}")
-    
+    CONTROLLER_TYPE = "MPPI"  # Change this to "MPC" to use random shooting, I made it so you can do both
+
     # Create environment
-    env = SimpleTruckEnv(track_length=30.0, render_mode="human")
+    env = SimpleTruckEnv(track_length=30.0, render_mode="human") # change to None for faster 
     
     # Run episodes
     results = []
     
     if CONTROLLER_TYPE == "MPPI":
-        print("\n📊 Using MPPI Controller (maintains mean sequence)")
         # Initialize MPPI controller once for all episodes
         mppi = MPPIController(H=H, N_seq=N_SEQ, sigma=0.6)
         
@@ -533,7 +391,6 @@ def main():
             mppi.U_mean = np.ones(H, dtype=int)
     
     else:  # MPC Random Shooting
-        print("\n📊 Using MPC Random Shooting (no persistence)")
         for episode in range(MAX_EPISODES):
             reward, steps, success, trajectory = run_episode(env, episode, render=True)
             results.append((reward, steps, success))
@@ -550,67 +407,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-"""
-Cost Function Explanation:
-
-This function evaluates the "cost" (i.e., how bad) a given state-action pair is for the truck.
-Lower cost is better. The MPPI/MPC controller uses this cost to choose actions that
-minimize the overall trajectory cost. Here's a breakdown of each term:
-
-1. Progress Toward Goal:
-   - `distance_to_goal = goal_x - x_pos`
-   - Cost += 5 * distance_to_goal
-   - Encourages the truck to move forward toward the finish line.
-   - The further from the goal, the higher the cost.
-
-2. Forward Velocity:
-   - Cost -= 2 * x_vel
-   - Rewards the truck for moving forward faster.
-   - Promotes efficiency and avoids being stuck.
-
-3. Pitch Penalty (Prevent flipping forward/backward):
-   - If abs(pitch) > 0.8: massive penalty (1000 * pitch)
-   - Else if abs(pitch) > 0.4: medium penalty (200 * pitch)
-   - Prevents the truck from flipping over during jumps or wheelies.
-
-4. Roll Penalty (Prevent tipping sideways):
-   - Similar to pitch: large penalty if rolling too much
-   - Ensures truck stays upright and avoids crashes.
-
-5. Angular Velocity:
-   - If abs(ang_vel) > 3.0: penalty of 200 * ang_vel
-   - Penalizes spinning out or uncontrolled rotations.
-
-6. Height Off the Ground:
-   - If z_pos > 0.6 and min_dist_to_obstacle > 2.0: penalty
-   - Discourages unnecessary wheelies far from obstacles.
-
-7. Obstacle Clearance Strategy:
-   - min_dist = min(dist1, dist2)
-   - If an obstacle is approaching (0.05 < min_dist < 3.0):
-       - Very close (<1.0) and too low: huge penalty (will hit obstacle)
-       - Far (>1.5) and action is slow: small penalty
-       - Medium or fast: small reward
-       - Close (0.5–1.5): must lift front wheel using fast speed
-       - Reward for good timing (high enough, fast enough)
-       - Penalty if too slow or too low
-   - This ensures the truck uses the correct speed and wheelie height to clear obstacles.
-
-8. Discourage unnecessary wheelies:
-   - If min_dist > 5.0 and action == 2 (fast): small penalty
-   - Prevents high wheelies when not needed.
-
-9. Stuck Truck Penalty:
-   - If x_vel < 0.5 and distance_to_goal > 1.0: penalty
-   - Encourages truck to keep moving toward the goal.
-
-Summary:
-- The cost function balances forward progress, speed, stability (pitch/roll), obstacle
-  clearance, and minimizing dangerous wheelies.
-- Controllers like MPPI/MPC use it to select sequences of actions that achieve the
-  goal safely and efficiently.
-"""
-
-
-# A SMALL HORIZON WORKS THE BEST !!!!!!!!
